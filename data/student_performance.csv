@@ -1,0 +1,1001 @@
+Student_ID,Gender,Study_Hours_Per_Day,Attendance_Percent,Parental_Education,Internet_Access,Test_Preparation,Math_Score,Reading_Score,Writing_Score,Average_Score,Performance_Level
+STU0001,Female,4.4,70.5,High School,Yes,Completed,55,51,78.0,61.33,Average
+STU0002,Male,0.3,69.2,High School,Yes,Completed,31,65,58.0,51.33,Average
+STU0003,Female,4.6,47.9,Bachelor's,Yes,Completed,68,55,80.0,67.67,Average
+STU0004,Female,4.1,79.4,Bachelor's,Yes,Completed,55,67,64.0,62.0,Average
+STU0005,Male,4.3,67.2,Master's,Yes,Not Completed,60,61,65.0,62.0,Average
+STU0006,Female,2.3,85.3,Diploma,Yes,Not Completed,54,74,48.0,58.67,Average
+STU0007,Male,3.0,96.8,Diploma,Yes,Completed,63,69,76.0,69.33,Good
+STU0008,Female,1.2,86.9,Diploma,No,Not Completed,43,52,62.0,52.33,Average
+STU0009,Female,2.7,64.7,Diploma,Yes,Completed,63,62,36.0,53.67,Average
+STU0010,Male,2.2,77.1,Bachelor's,Yes,Completed,51,72,76.0,66.33,Average
+STU0011,Female,3.0,97.8,High School,No,Completed,65,71,67.0,67.67,Average
+STU0012,Male,2.7,87.4,Bachelor's,Yes,Completed,90,53,58.0,67.0,Average
+STU0013,Male,3.4,77.3,High School,Yes,Not Completed,45,53,64.0,54.0,Average
+STU0014,Female,2.8,100.0,Bachelor's,Yes,Not Completed,45,71,67.0,61.0,Average
+STU0015,Male,3.9,80.3,Diploma,Yes,Completed,68,64,58.0,63.33,Average
+STU0016,Female,1.8,78.1,High School,Yes,Not Completed,55,57,61.0,57.67,Average
+STU0017,Female,3.5,95.5,High School,Yes,Completed,55,72,64.0,63.67,Average
+STU0018,Female,4.4,91.1,Diploma,Yes,Not Completed,72,63,48.0,61.0,Average
+STU0019,Male,4.1,75.4,Bachelor's,Yes,Completed,71,68,45.0,61.33,Average
+STU0020,Male,2.5,85.5,Bachelor's,Yes,Completed,62,66,68.0,65.33,Average
+STU0021,Female,3.4,81.1,Bachelor's,No,Not Completed,65,56,58.0,59.67,Average
+STU0022,Female,,65.3,High School,Yes,Completed,61,50,69.0,60.0,Average
+STU0023,Male,3.1,85.4,Diploma,Yes,Not Completed,57,58,60.0,58.33,Average
+STU0024,Female,2.2,79.0,Master's,Yes,Not Completed,57,63,49.0,56.33,Average
+STU0025,Female,2.3,89.5,Diploma,Yes,Not Completed,57,59,57.0,57.67,Average
+STU0026,Male,3.9,95.7,Master's,Yes,Not Completed,57,78,65.0,66.67,Average
+STU0027,Female,2.3,86.2,Bachelor's,Yes,Not Completed,57,59,47.0,54.33,Average
+STU0028,Male,4.9,71.5,Diploma,Yes,Not Completed,58,59,52.0,56.33,Average
+STU0029,Female,3.9,93.8,Master's,Yes,Not Completed,52,80,72.0,68.0,Average
+STU0030,Female,1.2,70.6,Master's,Yes,Completed,54,47,47.0,49.33,Average
+STU0031,Female,5.8,75.1,Diploma,No,Completed,59,72,68.0,66.33,Average
+STU0032,Female,2.5,83.9,Bachelor's,No,Not Completed,51,46,51.0,49.33,Average
+STU0033,Female,1.7,87.6,High School,Yes,Not Completed,64,57,64.0,61.67,Average
+STU0034,Male,2.2,62.0,Bachelor's,Yes,Completed,57,50,50.0,52.33,Average
+STU0035,Male,2.3,75.9,Master's,No,Not Completed,58,77,70.0,68.33,Average
+STU0036,Female,2.6,65.0,Diploma,Yes,Completed,59,50,52.0,53.67,Average
+STU0037,Male,2.6,87.1,Diploma,Yes,Completed,67,67,61.0,65.0,Average
+STU0038,Male,3.7,85.8,Diploma,Yes,Completed,59,75,75.0,69.67,Good
+STU0039,Male,3.2,84.4,Bachelor's,Yes,Completed,59,72,64.0,65.0,Average
+STU0040,Female,1.4,77.6,High School,Yes,Completed,33,73,51.0,52.33,Average
+STU0041,Male,1.5,69.8,Bachelor's,Yes,Not Completed,55,55,57.0,55.67,Average
+STU0042,Male,0.4,72.0,Diploma,Yes,Completed,53,47,51.0,50.33,Average
+STU0043,Male,3.9,84.1,Bachelor's,No,Completed,60,65,66.0,63.67,Average
+STU0044,Male,1.5,74.7,High School,Yes,Completed,43,61,28.0,44.0,Needs Improvement
+STU0045,Male,2.9,94.1,Diploma,Yes,Completed,86,75,67.0,76.0,Good
+STU0046,Female,2.7,97.0,Diploma,Yes,Completed,64,59,48.0,57.0,Average
+STU0047,Male,1.7,70.4,Bachelor's,Yes,Not Completed,55,45,63.0,54.33,Average
+STU0048,Female,3.0,83.8,High School,Yes,Completed,51,56,65.0,57.33,Average
+STU0049,Female,2.4,83.4,Diploma,No,Not Completed,63,58,78.0,66.33,Average
+STU0050,Male,1.7,80.0,Master's,Yes,Not Completed,63,52,84.0,66.33,Average
+STU0051,Female,3.4,82.2,Diploma,Yes,Not Completed,66,67,58.0,63.67,Average
+STU0052,Male,1.8,72.8,Bachelor's,Yes,Completed,67,74,68.0,69.67,Good
+STU0053,Female,2.8,86.8,Diploma,Yes,Not Completed,51,45,59.0,51.67,Average
+STU0054,Female,3.3,68.8,High School,Yes,Completed,61,68,53.0,60.67,Average
+STU0055,Male,4.8,89.9,Diploma,Yes,Not Completed,67,70,58.0,65.0,Average
+STU0056,Male,2.6,77.8,Diploma,Yes,Completed,69,66,63.0,66.0,Average
+STU0057,Female,2.4,82.9,Bachelor's,Yes,Completed,78,64,62.0,68.0,Average
+STU0058,Male,3.0,100.0,Diploma,No,Not Completed,47,54,60.0,53.67,Average
+STU0059,Female,1.4,82.9,High School,Yes,Not Completed,58,60,54.0,57.33,Average
+STU0060,Female,4.2,77.4,Diploma,Yes,Completed,50,71,68.0,63.0,Average
+STU0061,Male,2.3,80.5,Bachelor's,Yes,Not Completed,66,47,61.0,58.0,Average
+STU0062,Female,2.3,88.8,High School,Yes,Completed,68,71,67.0,68.67,Average
+STU0063,Female,3.3,59.0,Diploma,Yes,Not Completed,51,57,45.0,51.0,Average
+STU0064,Female,1.0,74.8,High School,Yes,Not Completed,31,51,41.0,41.0,Needs Improvement
+STU0065,Male,1.4,89.8,Bachelor's,Yes,Not Completed,53,58,45.0,52.0,Average
+STU0066,Male,3.5,62.5,Diploma,Yes,Not Completed,56,48,64.0,56.0,Average
+STU0067,Female,4.9,79.2,High School,Yes,Not Completed,78,78,73.0,76.33,Good
+STU0068,Female,0.3,83.1,High School,No,Not Completed,37,55,47.0,46.33,Needs Improvement
+STU0069,Male,2.9,70.2,Diploma,Yes,Not Completed,69,68,58.0,65.0,Average
+STU0070,Male,4.2,79.3,Bachelor's,Yes,Not Completed,73,78,65.0,72.0,Good
+STU0071,Male,2.5,80.4,Master's,No,Completed,76,65,63.0,68.0,Average
+STU0072,Female,2.6,100.0,Diploma,Yes,Not Completed,54,57,55.0,55.33,Average
+STU0073,Male,4.1,81.6,High School,No,Not Completed,61,61,59.0,60.33,Average
+STU0074,Female,3.5,78.8,High School,No,Not Completed,60,72,60.0,64.0,Average
+STU0075,Female,3.1,79.8,Bachelor's,Yes,Completed,62,63,52.0,59.0,Average
+STU0076,Female,1.0,74.8,High School,Yes,Not Completed,39,43,72.0,51.33,Average
+STU0077,Female,2.8,93.2,Bachelor's,Yes,Not Completed,81,69,54.0,68.0,Average
+STU0078,Female,3.6,78.0,High School,No,Not Completed,49,72,61.0,60.67,Average
+STU0079,Female,2.4,95.1,Master's,Yes,Completed,69,56,55.0,60.0,Average
+STU0080,Male,2.5,74.9,High School,Yes,Completed,72,47,56.0,58.33,Average
+STU0081,Male,2.1,75.0,High School,No,Not Completed,47,57,29.0,44.33,Needs Improvement
+STU0082,Female,2.8,85.3,Master's,Yes,Not Completed,57,60,66.0,61.0,Average
+STU0083,Male,2.0,85.5,Diploma,No,Completed,58,63,69.0,63.33,Average
+STU0084,Male,3.5,80.6,Diploma,Yes,Completed,54,67,77.0,66.0,Average
+STU0085,Male,3.3,83.7,Bachelor's,Yes,Completed,70,66,71.0,69.0,Average
+STU0086,Female,3.5,100.0,Bachelor's,Yes,Completed,63,63,77.0,67.67,Average
+STU0087,Male,1.6,65.4,Bachelor's,Yes,Not Completed,40,56,40.0,45.33,Needs Improvement
+STU0088,Male,0.5,77.9,Master's,No,Not Completed,29,45,62.0,45.33,Needs Improvement
+STU0089,Female,3.6,68.3,Diploma,,Not Completed,49,55,53.0,52.33,Average
+STU0090,Female,1.6,72.7,Master's,Yes,Completed,69,58,60.0,62.33,Average
+STU0091,Male,3.7,84.8,High School,Yes,Completed,75,66,73.0,71.33,Good
+STU0092,Male,3.4,84.8,High School,Yes,Completed,66,69,58.0,64.33,Average
+STU0093,Female,2.8,95.6,High School,Yes,Completed,59,64,60.0,61.0,Average
+STU0094,Male,0.3,96.5,High School,Yes,Completed,60,60,33.0,51.0,Average
+STU0095,Male,3.2,87.4,Diploma,No,Not Completed,68,68,43.0,59.67,Average
+STU0096,Male,3.1,96.8,Diploma,Yes,Completed,69,64,73.0,68.67,Average
+STU0097,Female,5.2,84.9,Bachelor's,No,Completed,72,75,73.0,73.33,Good
+STU0098,Male,3.6,98.0,High School,Yes,Not Completed,62,74,69.0,68.33,Average
+STU0099,Female,2.5,82.5,High School,Yes,Not Completed,71,48,56.0,58.33,Average
+STU0100,Female,0.8,91.7,Master's,Yes,Completed,45,59,64.0,56.0,Average
+STU0101,Male,4.3,73.5,Diploma,Yes,Not Completed,70,63,68.0,67.0,Average
+STU0102,Female,1.5,87.7,Diploma,No,Completed,37,48,44.0,43.0,Needs Improvement
+STU0103,Male,2.1,93.0,Bachelor's,No,Not Completed,62,67,55.0,61.33,Average
+STU0104,Female,3.2,75.9,High School,No,Completed,65,64,47.0,58.67,Average
+STU0105,Female,2.6,100.0,Master's,Yes,Completed,60,75,84.0,73.0,Good
+STU0106,Male,3.9,87.2,Master's,Yes,Not Completed,73,54,68.0,65.0,Average
+STU0107,Female,2.5,99.1,Diploma,Yes,Completed,47,73,58.0,59.33,Average
+STU0108,Male,4.0,71.2,Bachelor's,Yes,Not Completed,75,50,55.0,60.0,Average
+STU0109,Male,3.6,89.2,Diploma,Yes,Not Completed,58,66,60.0,61.33,Average
+STU0110,Female,1.3,75.2,Bachelor's,Yes,Completed,49,55,65.0,56.33,Average
+STU0111,Male,1.2,74.1,Master's,Yes,Not Completed,57,74,56.0,62.33,Average
+STU0112,Female,3.0,87.4,Diploma,Yes,Completed,66,69,66.0,67.0,Average
+STU0113,Female,3.7,82.2,High School,Yes,Not Completed,27,43,54.0,41.33,Needs Improvement
+STU0114,Male,4.8,87.1,Master's,Yes,Completed,58,87,67.0,70.67,Good
+STU0115,Male,1.8,80.3,High School,Yes,Completed,54,63,61.0,59.33,Average
+STU0116,Male,1.5,72.9,Diploma,Yes,Not Completed,51,68,55.0,58.0,Average
+STU0117,Female,4.2,77.3,Bachelor's,No,Not Completed,50,67,69.0,62.0,Average
+STU0118,Female,2.6,83.7,Bachelor's,Yes,Not Completed,67,51,45.0,54.33,Average
+STU0119,Male,3.8,87.2,High School,No,Not Completed,66,62,72.0,66.67,Average
+STU0120,Male,1.5,81.4,Diploma,Yes,Not Completed,61,54,63.0,59.33,Average
+STU0121,Female,4.4,95.5,Bachelor's,Yes,Completed,68,78,80.0,75.33,Good
+STU0122,Male,2.0,80.7,High School,Yes,Not Completed,54,58,50.0,54.0,Average
+STU0123,Female,3.3,99.2,High School,Yes,Not Completed,56,57,62.0,58.33,Average
+STU0124,Female,2.3,77.7,High School,Yes,Completed,51,64,64.0,59.67,Average
+STU0125,Male,2.6,95.9,Diploma,Yes,Not Completed,71,58,70.0,66.33,Average
+STU0126,Male,4.9,77.1,High School,Yes,Completed,62,73,73.0,69.33,Good
+STU0127,Male,2.6,89.7,High School,Yes,Not Completed,56,73,57.0,62.0,Average
+STU0128,Female,5.0,77.9,Bachelor's,Yes,Completed,90,75,71.0,78.67,Good
+STU0129,Female,4.8,75.5,Diploma,Yes,Completed,69,74,69.0,70.67,Good
+STU0130,Female,3.9,95.7,High School,Yes,Not Completed,73,61,60.0,64.67,Average
+STU0131,Female,2.5,94.1,Bachelor's,Yes,Completed,62,59,63.0,61.33,Average
+STU0132,Female,0.3,70.7,Diploma,Yes,Completed,50,44,38.0,44.0,Needs Improvement
+STU0133,Female,0.3,73.6,Diploma,Yes,Not Completed,37,37,52.0,42.0,Needs Improvement
+STU0134,Male,3.7,64.4,Bachelor's,Yes,Not Completed,75,69,58.0,67.33,Average
+STU0135,Female,0.9,61.4,Master's,Yes,Not Completed,50,45,46.0,47.0,Needs Improvement
+STU0136,Male,2.2,70.6,Bachelor's,Yes,Completed,66,67,58.0,63.67,Average
+STU0137,Male,1.9,88.1,Master's,Yes,Not Completed,55,54,67.0,58.67,Average
+STU0138,Female,3.5,97.4,High School,No,Completed,70,73,63.0,68.67,Average
+STU0139,Female,1.6,75.1,Master's,Yes,Completed,66,71,60.0,65.67,Average
+STU0140,Female,3.8,91.9,High School,No,Not Completed,63,61,58.0,60.67,Average
+STU0141,Female,4.9,90.1,High School,Yes,Completed,73,72,80.0,75.0,Good
+STU0142,Male,4.9,76.6,Bachelor's,Yes,Completed,79,67,78.0,74.67,Good
+STU0143,Male,2.7,72.4,Diploma,Yes,Not Completed,50,58,60.0,56.0,Average
+STU0144,Male,1.8,88.4,Diploma,Yes,Not Completed,49,65,60.0,58.0,Average
+STU0145,Male,2.4,76.9,Bachelor's,Yes,Not Completed,65,49,54.0,56.0,Average
+STU0146,Male,5.0,92.0,Master's,Yes,Not Completed,71,92,63.0,75.33,Good
+STU0147,Male,0.9,88.2,High School,No,Completed,41,73,63.0,59.0,Average
+STU0148,Male,0.8,88.3,High School,No,Completed,41,63,51.0,51.67,Average
+STU0149,Female,1.4,87.5,High School,Yes,Not Completed,49,63,54.0,55.33,Average
+STU0150,Male,6.3,94.4,Diploma,Yes,Not Completed,67,69,85.0,73.67,Good
+STU0151,Female,3.4,92.1,Master's,Yes,Not Completed,68,59,65.0,64.0,Average
+STU0152,Female,2.2,92.6,High School,No,Not Completed,59,55,56.0,56.67,Average
+STU0153,Female,2.3,91.0,High School,Yes,Completed,82,65,69.0,72.0,Good
+STU0154,Male,4.2,81.1,Diploma,Yes,Completed,72,73,74.0,73.0,Good
+STU0155,Male,1.7,70.7,Diploma,Yes,Completed,34,66,54.0,51.33,Average
+STU0156,Male,1.3,67.2,Bachelor's,Yes,Completed,66,54,53.0,57.67,Average
+STU0157,Male,2.1,82.3,Bachelor's,Yes,Completed,60,69,66.0,65.0,Average
+STU0158,Male,2.4,87.8,Master's,Yes,Completed,74,76,,72.67,Good
+STU0159,Male,2.2,100.0,Diploma,Yes,Not Completed,49,69,53.0,57.0,Average
+STU0160,Male,4.3,76.7,Master's,No,Not Completed,62,57,58.0,59.0,Average
+STU0161,Male,5.5,72.3,High School,Yes,Not Completed,52,73,67.0,64.0,Average
+STU0162,Male,3.5,96.3,Diploma,Yes,Not Completed,69,62,52.0,61.0,Average
+STU0163,Female,1.8,89.9,Bachelor's,Yes,Completed,52,64,63.0,59.67,Average
+STU0164,Female,1.0,86.2,Diploma,Yes,Completed,57,49,51.0,52.33,Average
+STU0165,Male,3.2,85.9,Bachelor's,Yes,Not Completed,58,72,53.0,61.0,Average
+STU0166,Male,2.3,84.4,Bachelor's,No,Completed,51,55,57.0,54.33,Average
+STU0167,Male,1.9,80.9,Bachelor's,No,Not Completed,55,54,64.0,57.67,Average
+STU0168,Male,3.7,72.0,Bachelor's,Yes,Completed,57,84,63.0,68.0,Average
+STU0169,Female,0.7,74.8,Diploma,No,Not Completed,40,56,48.0,48.0,Needs Improvement
+STU0170,Male,2.3,82.4,Master's,Yes,Not Completed,42,78,59.0,59.67,Average
+STU0171,Female,1.0,73.4,High School,Yes,Completed,61,60,38.0,53.0,Average
+STU0172,Male,2.7,75.3,High School,Yes,Not Completed,63,72,48.0,61.0,Average
+STU0173,Male,2.3,89.4,High School,Yes,Completed,60,63,67.0,63.33,Average
+STU0174,Female,4.2,86.3,Diploma,No,Not Completed,69,71,68.0,69.33,Good
+STU0175,Female,4.3,84.7,Master's,Yes,Not Completed,51,69,53.0,57.67,Average
+STU0176,Male,4.8,91.3,High School,Yes,Completed,65,75,71.0,70.33,Good
+STU0177,Female,4.2,96.1,Bachelor's,Yes,Completed,60,84,78.0,74.0,Good
+STU0178,Female,2.4,74.2,Diploma,No,Completed,45,59,68.0,57.33,Average
+STU0179,Male,3.4,75.9,Bachelor's,Yes,Not Completed,56,60,61.0,59.0,Average
+STU0180,Male,2.5,72.6,Diploma,No,Not Completed,54,43,67.0,54.67,Average
+STU0181,Male,4.8,63.8,High School,Yes,Not Completed,73,62,61.0,65.33,Average
+STU0182,Female,1.0,75.6,Bachelor's,Yes,Not Completed,39,43,44.0,42.0,Needs Improvement
+STU0183,Female,6.3,74.0,Master's,Yes,Not Completed,87,79,67.0,77.67,Good
+STU0184,Male,4.6,71.6,Master's,Yes,Not Completed,71,74,53.0,66.0,Average
+STU0185,Male,3.7,73.3,Bachelor's,Yes,Not Completed,66,58,50.0,58.0,Average
+STU0186,Male,4.1,86.2,Diploma,Yes,Completed,67,82,85.0,78.0,Good
+STU0187,Male,1.5,83.1,High School,Yes,Not Completed,49,36,54.0,46.33,Needs Improvement
+STU0188,Female,4.9,92.1,Master's,Yes,Not Completed,74,71,60.0,68.33,Average
+STU0189,Female,1.9,81.9,High School,Yes,Completed,53,54,53.0,53.33,Average
+STU0190,Male,4.0,77.4,Master's,Yes,Completed,77,85,64.0,75.33,Good
+STU0191,Female,3.7,94.5,Diploma,Yes,Completed,71,63,54.0,62.67,Average
+STU0192,Male,3.0,97.5,High School,Yes,Not Completed,57,45,66.0,56.0,Average
+STU0193,Female,1.9,83.5,High School,Yes,Completed,55,56,55.0,55.33,Average
+STU0194,Female,4.2,84.2,High School,Yes,Completed,56,89,73.0,72.67,Good
+STU0195,Male,2.0,83.6,High School,No,Completed,56,59,38.0,51.0,Average
+STU0196,Male,3.1,90.0,Bachelor's,Yes,Not Completed,62,49,52.0,54.33,Average
+STU0197,Female,3.8,74.0,Master's,No,Not Completed,47,64,69.0,60.0,Average
+STU0198,Female,3.3,84.9,High School,Yes,Completed,71,61,71.0,67.67,Average
+STU0199,Female,4.3,69.5,High School,Yes,Completed,80,59,68.0,69.0,Average
+STU0200,Male,3.1,92.5,Master's,Yes,Completed,76,68,65.0,69.67,Good
+STU0201,Male,4.1,84.3,High School,Yes,Not Completed,56,58,70.0,61.33,Average
+STU0202,Female,3.2,76.7,Master's,No,Completed,61,79,57.0,65.67,Average
+STU0203,Male,1.5,78.2,Bachelor's,Yes,Not Completed,45,56,54.0,51.67,Average
+STU0204,Female,0.9,91.5,Bachelor's,Yes,Completed,57,57,52.0,55.33,Average
+STU0205,Male,5.2,84.3,High School,Yes,Not Completed,57,66,71.0,64.67,Average
+STU0206,Male,,82.9,High School,Yes,Not Completed,58,61,70.0,63.0,Average
+STU0207,Female,0.5,96.3,High School,Yes,Not Completed,57,61,54.0,57.33,Average
+STU0208,Male,3.4,83.7,High School,Yes,Not Completed,51,54,66.0,57.0,Average
+STU0209,Female,2.9,80.9,High School,Yes,Completed,65,55,53.0,57.67,Average
+STU0210,Male,2.0,86.4,Diploma,Yes,Not Completed,55,56,53.0,54.67,Average
+STU0211,Female,4.0,82.6,Master's,Yes,Not Completed,75,67,70.0,70.67,Good
+STU0212,Female,4.7,66.1,Diploma,No,Not Completed,40,69,51.0,53.33,Average
+STU0213,Male,3.9,93.1,Master's,Yes,Not Completed,57,72,72.0,67.0,Average
+STU0214,Male,4.2,82.6,Bachelor's,Yes,Completed,56,85,74.0,71.67,Good
+STU0215,Male,1.2,79.2,Diploma,Yes,Completed,54,60,47.0,53.67,Average
+STU0216,Male,3.0,75.6,Bachelor's,Yes,Completed,57,62,67.0,62.0,Average
+STU0217,Male,2.1,70.5,Bachelor's,Yes,Completed,50,74,55.0,59.67,Average
+STU0218,Male,1.4,82.0,Diploma,No,Not Completed,54,53,50.0,52.33,Average
+STU0219,Male,3.1,67.2,High School,Yes,Completed,58,50,49.0,52.33,Average
+STU0220,Male,4.1,87.9,Diploma,Yes,Not Completed,48,59,53.0,53.33,Average
+STU0221,Male,0.3,84.3,Diploma,Yes,Completed,48,57,45.0,50.0,Average
+STU0222,Female,6.2,96.0,Bachelor's,Yes,Completed,86,80,72.0,79.33,Good
+STU0223,Female,1.8,66.7,High School,No,Not Completed,43,58,57.0,52.67,Average
+STU0224,Female,3.1,73.5,High School,Yes,Completed,76,62,72.0,70.0,Good
+STU0225,Male,3.6,100.0,Diploma,Yes,Not Completed,68,64,57.0,63.0,Average
+STU0226,Female,1.2,89.9,High School,No,Completed,53,53,51.0,52.33,Average
+STU0227,Female,1.3,90.9,Bachelor's,Yes,Completed,42,63,62.0,55.67,Average
+STU0228,Male,3.9,78.5,Bachelor's,Yes,Not Completed,82,68,42.0,64.0,Average
+STU0229,Male,3.1,75.5,High School,Yes,Not Completed,47,51,53.0,50.33,Average
+STU0230,Female,4.6,87.0,High School,Yes,Not Completed,77,65,62.0,68.0,Average
+STU0231,Male,3.0,74.5,Master's,No,Not Completed,58,65,71.0,64.67,Average
+STU0232,Male,3.0,77.9,Master's,Yes,Completed,68,72,70.0,70.0,Good
+STU0233,Female,5.5,78.7,Diploma,Yes,Completed,74,68,56.0,66.0,Average
+STU0234,Female,1.8,91.6,High School,Yes,Completed,57,65,63.0,61.67,Average
+STU0235,Male,1.5,100.0,High School,Yes,Completed,57,56,65.0,59.33,Average
+STU0236,Female,3.8,70.5,High School,Yes,Completed,78,68,68.0,71.33,Good
+STU0237,Male,3.6,76.0,Diploma,Yes,Completed,62,66,57.0,61.67,Average
+STU0238,Male,1.9,88.6,High School,Yes,Not Completed,51,34,65.0,50.0,Average
+STU0239,Male,3.7,88.6,Master's,Yes,Not Completed,72,77,67.0,72.0,Good
+STU0240,Male,3.3,62.2,High School,No,Not Completed,43,59,49.0,50.33,Average
+STU0241,Female,4.2,60.8,High School,No,Not Completed,43,51,63.0,52.33,Average
+STU0242,Female,3.4,71.9,High School,Yes,Not Completed,42,66,58.0,55.33,Average
+STU0243,Male,4.7,100.0,Diploma,Yes,Completed,85,75,78.0,79.33,Good
+STU0244,Male,3.9,73.6,Bachelor's,Yes,Not Completed,63,76,56.0,65.0,Average
+STU0245,Female,4.6,100.0,Master's,Yes,Completed,71,78,80.0,76.33,Good
+STU0246,Male,3.9,77.8,High School,Yes,Completed,61,73,66.0,66.67,Average
+STU0247,Male,3.0,66.6,High School,Yes,Not Completed,59,59,43.0,53.67,Average
+STU0248,Female,3.7,79.0,Diploma,Yes,Not Completed,74,56,67.0,65.67,Average
+STU0249,Female,2.2,100.0,High School,Yes,Not Completed,75,63,63.0,67.0,Average
+STU0250,Male,2.9,76.8,Master's,Yes,Completed,60,69,65.0,64.67,Average
+STU0251,Male,2.7,77.8,High School,No,Not Completed,33,63,42.0,46.0,Needs Improvement
+STU0252,Male,3.4,93.9,Bachelor's,Yes,Completed,70,65,54.0,63.0,Average
+STU0253,Male,1.7,81.4,Master's,Yes,Completed,71,63,65.0,66.33,Average
+STU0254,Male,1.3,95.2,Diploma,No,Completed,47,63,67.0,59.0,Average
+STU0255,Female,3.6,94.7,Bachelor's,Yes,Not Completed,63,68,73.0,68.0,Average
+STU0256,Female,0.3,81.6,Master's,Yes,Not Completed,39,62,46.0,49.0,Needs Improvement
+STU0257,Male,4.3,79.5,Bachelor's,Yes,Completed,70,75,64.0,69.67,Good
+STU0258,Male,3.6,78.1,Bachelor's,Yes,Completed,67,75,65.0,69.0,Average
+STU0259,Male,2.7,60.7,High School,Yes,Completed,49,65,63.0,59.0,Average
+STU0260,Female,2.9,82.2,Diploma,Yes,Completed,55,62,67.0,61.33,Average
+STU0261,Male,2.9,85.1,Diploma,Yes,Not Completed,58,54,63.0,58.33,Average
+STU0262,Male,2.5,56.8,High School,Yes,Not Completed,40,45,51.0,45.33,Needs Improvement
+STU0263,Male,2.2,74.0,High School,Yes,Not Completed,42,59,47.0,49.33,Average
+STU0264,Female,2.5,76.5,Bachelor's,Yes,Not Completed,66,55,59.0,60.0,Average
+STU0265,Male,3.3,85.9,High School,Yes,Completed,73,53,58.0,61.33,Average
+STU0266,Male,1.7,70.7,High School,Yes,Not Completed,56,47,54.0,52.33,Average
+STU0267,Male,1.9,78.0,Diploma,Yes,Completed,56,56,62.0,58.0,Average
+STU0268,Female,3.1,88.9,Diploma,Yes,Not Completed,60,57,56.0,57.67,Average
+STU0269,Male,0.9,69.0,High School,Yes,Not Completed,42,64,43.0,49.67,Average
+STU0270,Female,2.4,78.4,High School,Yes,Not Completed,54,61,59.0,58.0,Average
+STU0271,Female,3.9,59.7,Bachelor's,Yes,Completed,61,70,65.0,65.33,Average
+STU0272,Female,1.2,78.4,Diploma,Yes,Not Completed,48,59,40.0,49.0,Needs Improvement
+STU0273,Female,2.9,67.2,High School,Yes,Completed,63,69,61.0,64.33,Average
+STU0274,Female,2.7,100.0,Bachelor's,No,Not Completed,52,60,73.0,61.67,Average
+STU0275,Female,3.7,89.8,Master's,Yes,Completed,58,76,72.0,68.67,Average
+STU0276,Female,1.1,75.7,Bachelor's,No,Completed,56,61,47.0,54.67,Average
+STU0277,Male,2.9,81.0,Diploma,Yes,Completed,55,50,70.0,58.33,Average
+STU0278,Female,3.2,87.2,Bachelor's,Yes,Not Completed,58,77,63.0,66.0,Average
+STU0279,Female,0.9,89.6,High School,Yes,Not Completed,54,47,48.0,49.67,Average
+STU0280,Male,2.6,68.1,Bachelor's,Yes,Completed,63,64,37.0,54.67,Average
+STU0281,Male,2.7,83.8,Master's,Yes,Completed,55,57,75.0,62.33,Average
+STU0282,Male,1.7,89.5,Bachelor's,Yes,Not Completed,65,58,61.0,61.33,Average
+STU0283,Male,2.0,74.9,Diploma,Yes,Completed,56,81,59.0,65.33,Average
+STU0284,Male,2.0,71.7,Bachelor's,Yes,Not Completed,53,58,60.0,57.0,Average
+STU0285,Male,3.3,86.4,Bachelor's,Yes,Not Completed,59,69,73.0,67.0,Average
+STU0286,Male,1.1,82.0,Bachelor's,No,Not Completed,43,52,45.0,46.67,Needs Improvement
+STU0287,Female,3.9,73.7,High School,Yes,Not Completed,65,79,57.0,67.0,Average
+STU0288,Male,3.8,71.4,High School,Yes,Not Completed,49,67,53.0,56.33,Average
+STU0289,Male,2.6,80.1,High School,Yes,Not Completed,66,48,55.0,56.33,Average
+STU0290,Male,5.2,91.9,Master's,No,Completed,79,78,63.0,73.33,Good
+STU0291,Male,2.9,74.5,Bachelor's,Yes,Not Completed,46,49,54.0,49.67,Average
+STU0292,Female,4.8,88.8,Master's,Yes,Completed,67,84,76.0,75.67,Good
+STU0293,Male,2.9,60.6,Master's,Yes,Not Completed,71,65,59.0,65.0,Average
+STU0294,Male,2.9,81.7,Master's,No,Completed,65,68,44.0,59.0,Average
+STU0295,Female,3.2,75.7,High School,No,Completed,41,70,56.0,55.67,Average
+STU0296,Male,4.8,60.2,Diploma,Yes,Not Completed,47,66,59.0,57.33,Average
+STU0297,Male,3.3,92.8,High School,Yes,Not Completed,72,62,72.0,68.67,Average
+STU0298,Male,3.3,85.8,Bachelor's,No,Not Completed,80,59,59.0,66.0,Average
+STU0299,Female,2.5,67.8,Bachelor's,Yes,Completed,69,43,55.0,55.67,Average
+STU0300,Male,2.7,72.6,Bachelor's,No,Completed,72,67,67.0,68.67,Average
+STU0301,Female,1.4,92.4,Diploma,Yes,Not Completed,59,62,56.0,59.0,Average
+STU0302,Female,3.2,60.7,Master's,Yes,Completed,59,69,65.0,64.33,Average
+STU0303,Female,2.2,73.0,Diploma,Yes,Not Completed,58,59,56.0,57.67,Average
+STU0304,Male,4.6,100.0,Diploma,Yes,Not Completed,60,77,74.0,70.33,Good
+STU0305,Female,2.1,99.0,High School,Yes,Not Completed,62,49,60.0,57.0,Average
+STU0306,Female,4.1,95.2,High School,Yes,Completed,72,54,71.0,65.67,Average
+STU0307,Female,4.5,84.5,Master's,Yes,Not Completed,55,75,74.0,68.0,Average
+STU0308,Female,2.6,74.3,High School,Yes,Not Completed,53,68,51.0,57.33,Average
+STU0309,Female,3.9,70.7,Bachelor's,No,Completed,55,52,69.0,58.67,Average
+STU0310,Male,2.7,86.2,Bachelor's,No,Not Completed,43,72,61.0,58.67,Average
+STU0311,Female,2.2,100.0,Bachelor's,Yes,Completed,79,54,63.0,65.33,Average
+STU0312,Male,2.6,80.3,Master's,No,Not Completed,64,62,60.0,62.0,Average
+STU0313,Female,2.5,81.9,High School,Yes,Completed,69,50,55.0,58.0,Average
+STU0314,Female,3.9,75.0,High School,Yes,Not Completed,56,54,61.0,57.0,Average
+STU0315,Male,4.0,73.7,High School,Yes,Completed,73,73,62.0,69.33,Good
+STU0316,Female,2.0,75.7,High School,Yes,Completed,38,38,58.0,44.67,Needs Improvement
+STU0317,Female,2.6,76.3,Master's,Yes,Completed,60,60,61.0,60.33,Average
+STU0318,Male,4.1,82.5,High School,Yes,Not Completed,45,59,75.0,59.67,Average
+STU0319,Male,3.3,88.7,High School,Yes,Not Completed,65,52,61.0,59.33,Average
+STU0320,Male,2.6,81.8,Diploma,Yes,Completed,52,65,51.0,56.0,Average
+STU0321,Male,0.8,77.5,Diploma,No,Not Completed,46,66,48.0,53.33,Average
+STU0322,Male,4.3,91.0,High School,Yes,Not Completed,41,71,77.0,63.0,Average
+STU0323,Male,1.4,84.2,High School,No,Completed,49,59,49.0,52.33,Average
+STU0324,Male,3.0,76.4,High School,Yes,Not Completed,56,52,47.0,51.67,Average
+STU0325,Male,3.3,84.8,Bachelor's,Yes,Not Completed,56,47,56.0,53.0,Average
+STU0326,Female,3.4,70.6,High School,Yes,Completed,58,60,68.0,62.0,Average
+STU0327,Female,3.0,77.6,Bachelor's,Yes,Completed,80,65,67.0,70.67,Good
+STU0328,Female,2.7,85.1,High School,Yes,Completed,57,72,52.0,60.33,Average
+STU0329,Male,3.8,87.5,Diploma,Yes,Completed,78,64,76.0,72.67,Good
+STU0330,Female,2.6,78.4,High School,Yes,Completed,46,60,57.0,54.33,Average
+STU0331,Male,3.2,92.5,Diploma,Yes,Completed,57,77,66.0,66.67,Average
+STU0332,Female,2.9,91.2,High School,Yes,Not Completed,61,64,57.0,60.67,Average
+STU0333,Male,4.3,78.8,Diploma,Yes,Completed,77,75,65.0,72.33,Good
+STU0334,Female,2.8,61.2,Bachelor's,Yes,Completed,37,60,74.0,57.0,Average
+STU0335,Male,1.0,81.6,Bachelor's,No,Completed,43,46,50.0,46.33,Needs Improvement
+STU0336,Male,2.2,72.6,Diploma,Yes,Completed,53,59,66.0,59.33,Average
+STU0337,Male,3.2,76.5,High School,Yes,Completed,53,65,43.0,53.67,Average
+STU0338,Male,1.4,69.1,Bachelor's,Yes,Completed,61,70,50.0,60.33,Average
+STU0339,Female,5.4,83.4,High School,Yes,Completed,58,69,80.0,69.0,Average
+STU0340,Male,3.1,82.6,High School,Yes,Completed,61,63,65.0,63.0,Average
+STU0341,Male,2.0,77.8,High School,Yes,Completed,51,60,61.0,57.33,Average
+STU0342,Male,4.5,83.0,Master's,Yes,Completed,70,81,88.0,79.67,Good
+STU0343,Female,4.1,87.7,Master's,Yes,Completed,63,87,70.0,73.33,Good
+STU0344,Male,1.8,81.0,High School,Yes,Not Completed,42,56,60.0,52.67,Average
+STU0345,Male,1.7,85.9,Diploma,Yes,Not Completed,69,57,60.0,62.0,Average
+STU0346,Female,3.4,90.4,Bachelor's,Yes,Not Completed,75,63,38.0,58.67,Average
+STU0347,Female,2.2,95.8,High School,Yes,Not Completed,38,65,63.0,55.33,Average
+STU0348,Male,1.2,76.8,Master's,Yes,Completed,52,63,53.0,56.0,Average
+STU0349,Male,4.3,93.6,High School,Yes,Completed,66,68,71.0,68.33,Average
+STU0350,Male,2.8,80.9,Diploma,Yes,Not Completed,60,74,51.0,61.67,Average
+STU0351,Female,4.4,58.5,High School,Yes,Completed,66,68,65.0,66.33,Average
+STU0352,Male,3.5,88.4,Diploma,Yes,Completed,50,67,60.0,59.0,Average
+STU0353,Female,2.5,78.2,Bachelor's,Yes,Completed,56,64,64.0,61.33,Average
+STU0354,Male,2.0,92.6,Master's,Yes,Not Completed,70,66,47.0,61.0,Average
+STU0355,Female,3.4,91.2,Bachelor's,Yes,Completed,60,77,71.0,69.33,Good
+STU0356,Male,4.8,84.4,High School,Yes,Not Completed,66,75,48.0,63.0,Average
+STU0357,Male,3.6,84.7,High School,Yes,Completed,55,68,53.0,58.67,Average
+STU0358,Female,3.3,90.5,Bachelor's,Yes,Not Completed,61,51,49.0,53.67,Average
+STU0359,Male,0.9,92.4,Bachelor's,Yes,Completed,60,62,58.0,60.0,Average
+STU0360,Male,3.3,90.7,Bachelor's,No,Not Completed,41,58,46.0,48.33,Needs Improvement
+STU0361,Female,3.5,91.4,Master's,No,Completed,63,62,50.0,58.33,Average
+STU0362,Male,4.2,76.8,High School,Yes,Not Completed,66,68,67.0,67.0,Average
+STU0363,Male,3.4,72.5,Diploma,Yes,Completed,81,62,53.0,65.33,Average
+STU0364,Male,2.2,84.2,High School,Yes,Completed,47,63,57.0,55.67,Average
+STU0365,Female,3.8,72.6,Bachelor's,Yes,Completed,81,70,75.0,75.33,Good
+STU0366,Female,5.8,57.4,Bachelor's,Yes,Not Completed,57,70,69.0,65.33,Average
+STU0367,Female,2.5,94.3,Diploma,Yes,Not Completed,58,64,57.0,59.67,Average
+STU0368,Female,2.6,92.5,Bachelor's,Yes,Not Completed,58,62,66.0,62.0,Average
+STU0369,Male,1.5,84.7,High School,No,Completed,35,37,47.0,39.67,Needs Improvement
+STU0370,Female,4.1,86.5,Bachelor's,Yes,Not Completed,75,90,75.0,80.0,Good
+STU0371,Male,3.0,86.4,Diploma,Yes,Not Completed,64,62,46.0,57.33,Average
+STU0372,Female,2.3,74.4,High School,Yes,Not Completed,66,59,52.0,59.0,Average
+STU0373,Male,4.7,83.8,Bachelor's,Yes,Completed,68,77,66.0,70.33,Good
+STU0374,Female,2.5,77.7,Master's,No,Not Completed,54,63,50.0,55.67,Average
+STU0375,Female,1.5,88.7,Bachelor's,Yes,Not Completed,50,55,66.0,57.0,Average
+STU0376,Male,4.0,77.6,Bachelor's,Yes,Not Completed,57,63,68.0,62.67,Average
+STU0377,Male,2.0,97.4,Diploma,Yes,Not Completed,55,72,53.0,60.0,Average
+STU0378,Male,1.5,88.8,Bachelor's,Yes,Not Completed,66,73,58.0,65.67,Average
+STU0379,Male,4.8,79.9,Bachelor's,Yes,Not Completed,65,71,75.0,70.33,Good
+STU0380,Male,0.3,85.8,Bachelor's,Yes,Not Completed,45,51,40.0,45.33,Needs Improvement
+STU0381,Female,0.8,82.1,Diploma,No,Not Completed,45,41,41.0,42.33,Needs Improvement
+STU0382,Female,3.0,93.7,Diploma,Yes,Not Completed,63,62,45.0,56.67,Average
+STU0383,Male,5.4,84.2,High School,No,Not Completed,72,66,65.0,67.67,Average
+STU0384,Female,2.5,74.5,High School,Yes,Not Completed,50,62,49.0,53.67,Average
+STU0385,Female,3.6,84.3,High School,No,Not Completed,56,58,47.0,53.67,Average
+STU0386,Female,2.2,68.8,Bachelor's,Yes,Not Completed,52,60,44.0,52.0,Average
+STU0387,Female,1.2,88.4,Bachelor's,Yes,Completed,61,57,34.0,50.67,Average
+STU0388,Female,0.3,63.8,Bachelor's,Yes,Completed,47,41,56.0,48.0,Needs Improvement
+STU0389,Male,3.6,81.3,Bachelor's,Yes,Completed,64,71,69.0,68.0,Average
+STU0390,Male,3.9,84.7,Master's,Yes,Not Completed,56,59,70.0,61.67,Average
+STU0391,Female,2.8,72.6,Bachelor's,Yes,Not Completed,39,72,57.0,56.0,Average
+STU0392,Female,3.1,69.8,Bachelor's,No,Not Completed,44,51,61.0,52.0,Average
+STU0393,Female,4.7,85.9,Bachelor's,Yes,Completed,59,74,88.0,73.67,Good
+STU0394,Male,2.1,78.4,Diploma,Yes,Completed,59,61,69.0,63.0,Average
+STU0395,Male,3.9,82.0,Diploma,No,Completed,72,58,56.0,62.0,Average
+STU0396,Female,3.4,84.3,High School,Yes,Completed,63,60,53.0,58.67,Average
+STU0397,Female,1.2,94.5,High School,Yes,Not Completed,38,50,59.0,49.0,Needs Improvement
+STU0398,Male,1.4,87.9,Master's,No,Not Completed,44,54,52.0,50.0,Average
+STU0399,Male,5.1,76.3,Bachelor's,Yes,Completed,67,69,72.0,69.33,Good
+STU0400,Female,3.4,81.0,High School,Yes,Completed,64,52,74.0,63.33,Average
+STU0401,Female,2.7,98.5,Diploma,Yes,Not Completed,50,61,50.0,53.67,Average
+STU0402,Female,3.0,80.7,Bachelor's,Yes,Not Completed,56,64,57.0,59.0,Average
+STU0403,Male,1.0,79.4,Master's,Yes,Not Completed,34,55,57.0,48.67,Needs Improvement
+STU0404,Female,5.3,80.9,High School,Yes,Completed,75,66,71.0,70.67,Good
+STU0405,Female,4.3,95.5,High School,Yes,Not Completed,57,61,71.0,63.0,Average
+STU0406,Female,0.7,99.2,Master's,Yes,Not Completed,52,34,52.0,46.0,Needs Improvement
+STU0407,Female,3.6,86.3,High School,Yes,Completed,54,33,68.0,51.67,Average
+STU0408,Male,0.9,67.6,High School,Yes,Not Completed,32,49,45.0,42.0,Needs Improvement
+STU0409,Female,4.3,78.1,Diploma,Yes,Completed,69,79,74.0,74.0,Good
+STU0410,Male,3.1,95.2,Diploma,Yes,Completed,65,71,74.0,70.0,Good
+STU0411,Female,1.0,83.4,Master's,Yes,Not Completed,55,68,55.0,59.33,Average
+STU0412,Male,1.2,86.4,High School,No,Not Completed,42,44,42.0,42.67,Needs Improvement
+STU0413,Male,3.0,84.9,Bachelor's,Yes,Not Completed,66,49,64.0,59.67,Average
+STU0414,Male,2.0,94.8,Master's,Yes,Not Completed,58,82,63.0,67.67,Average
+STU0415,Female,5.5,80.9,Diploma,No,Not Completed,80,78,57.0,71.67,Good
+STU0416,Female,2.6,87.2,High School,Yes,Not Completed,44,52,57.0,51.0,Average
+STU0417,Male,1.5,63.6,Bachelor's,Yes,Completed,58,41,60.0,53.0,Average
+STU0418,Male,3.3,80.0,Bachelor's,Yes,Not Completed,49,55,79.0,61.0,Average
+STU0419,Female,4.1,72.2,High School,Yes,Not Completed,70,74,47.0,63.67,Average
+STU0420,Male,2.5,78.9,High School,,Not Completed,48,53,56.0,52.33,Average
+STU0421,Male,3.2,100.0,Master's,Yes,Not Completed,74,71,45.0,63.33,Average
+STU0422,Male,2.1,82.6,Master's,Yes,Not Completed,55,61,40.0,52.0,Average
+STU0423,Male,1.1,99.2,Diploma,Yes,Completed,59,55,75.0,63.0,Average
+STU0424,Female,2.2,73.7,Bachelor's,No,Not Completed,59,54,61.0,58.0,Average
+STU0425,Male,4.0,78.0,Diploma,No,Not Completed,59,62,47.0,56.0,Average
+STU0426,Male,2.9,85.7,Bachelor's,Yes,Completed,53,61,53.0,55.67,Average
+STU0427,Male,3.4,81.4,High School,Yes,Not Completed,51,81,57.0,63.0,Average
+STU0428,Female,2.3,85.5,Bachelor's,Yes,Not Completed,67,64,60.0,63.67,Average
+STU0429,Female,3.0,85.6,Diploma,No,Completed,65,55,74.0,64.67,Average
+STU0430,Male,3.6,70.0,Master's,Yes,Not Completed,49,69,68.0,62.0,Average
+STU0431,Female,4.7,92.6,Diploma,Yes,Not Completed,72,70,61.0,67.67,Average
+STU0432,Female,3.3,81.0,Master's,Yes,Completed,69,78,64.0,70.33,Good
+STU0433,Male,0.4,94.2,High School,Yes,Not Completed,60,49,50.0,53.0,Average
+STU0434,Female,1.7,78.5,Diploma,No,Completed,61,57,54.0,57.33,Average
+STU0435,Female,3.4,80.6,Diploma,Yes,Completed,69,51,65.0,61.67,Average
+STU0436,Male,3.6,84.2,High School,Yes,Not Completed,66,52,56.0,58.0,Average
+STU0437,Female,1.1,78.0,Bachelor's,Yes,Not Completed,69,51,61.0,60.33,Average
+STU0438,Male,2.0,69.9,Diploma,Yes,Not Completed,46,46,53.0,48.33,Needs Improvement
+STU0439,Male,1.0,78.2,Master's,Yes,Completed,57,62,57.0,58.67,Average
+STU0440,Male,1.9,82.6,Diploma,Yes,Not Completed,57,67,48.0,57.33,Average
+STU0441,Female,2.6,100.0,Bachelor's,No,Completed,61,64,65.0,63.33,Average
+STU0442,Male,3.0,89.2,High School,Yes,Not Completed,49,77,65.0,63.67,Average
+STU0443,Male,3.6,82.4,Diploma,No,Completed,52,64,60.0,58.67,Average
+STU0444,Male,2.4,65.9,Bachelor's,Yes,Not Completed,54,61,55.0,56.67,Average
+STU0445,Female,4.1,70.8,High School,Yes,Completed,54,63,71.0,62.67,Average
+STU0446,Male,5.1,74.2,High School,No,Not Completed,62,56,67.0,61.67,Average
+STU0447,Female,4.5,81.3,Bachelor's,Yes,Not Completed,74,69,60.0,67.67,Average
+STU0448,Male,4.5,71.6,High School,Yes,Not Completed,65,61,57.0,61.0,Average
+STU0449,Female,2.7,87.8,Bachelor's,Yes,Not Completed,65,73,65.0,67.67,Average
+STU0450,Female,1.4,77.7,Diploma,Yes,Completed,46,57,64.0,55.67,Average
+STU0451,Female,2.0,94.2,Master's,Yes,Not Completed,55,73,62.0,63.33,Average
+STU0452,Female,2.1,89.8,Bachelor's,Yes,Not Completed,54,48,47.0,49.67,Average
+STU0453,Female,0.3,70.3,Master's,Yes,Not Completed,59,52,41.0,50.67,Average
+STU0454,Male,1.8,81.2,High School,Yes,Not Completed,46,45,49.0,46.67,Needs Improvement
+STU0455,Male,5.0,88.9,High School,Yes,Completed,77,78,78.0,77.67,Good
+STU0456,Male,4.4,80.4,Diploma,Yes,Not Completed,68,57,60.0,61.67,Average
+STU0457,Female,2.6,79.6,Diploma,No,Completed,64,65,71.0,66.67,Average
+STU0458,Female,4.9,94.7,Master's,Yes,Completed,85,78,81.0,81.33,Good
+STU0459,Male,3.1,93.8,Diploma,Yes,Not Completed,69,65,66.0,66.67,Average
+STU0460,Male,5.4,82.2,High School,Yes,Completed,71,80,71.0,74.0,Good
+STU0461,Male,3.0,100.0,Bachelor's,Yes,Completed,67,69,81.0,72.33,Good
+STU0462,Male,3.0,74.5,High School,Yes,Completed,57,61,64.0,60.67,Average
+STU0463,Male,3.0,95.2,Master's,Yes,Completed,63,69,85.0,72.33,Good
+STU0464,Female,2.6,85.6,Bachelor's,Yes,Completed,67,63,72.0,67.33,Average
+STU0465,Female,4.9,74.1,Diploma,Yes,Not Completed,59,71,72.0,67.33,Average
+STU0466,Male,0.9,89.2,High School,No,Completed,68,54,51.0,57.67,Average
+STU0467,Female,2.4,87.2,High School,Yes,Not Completed,42,59,51.0,50.67,Average
+STU0468,Male,3.2,80.7,High School,Yes,Completed,66,67,64.0,65.67,Average
+STU0469,Female,4.1,85.0,Diploma,Yes,Not Completed,55,58,54.0,55.67,Average
+STU0470,Male,3.1,82.2,Bachelor's,Yes,Completed,73,70,59.0,67.33,Average
+STU0471,Male,2.5,100.0,Bachelor's,Yes,Not Completed,67,69,58.0,64.67,Average
+STU0472,Male,0.3,86.3,Bachelor's,Yes,Not Completed,64,45,60.0,56.33,Average
+STU0473,Male,1.8,92.2,Bachelor's,Yes,Completed,67,60,46.0,57.67,Average
+STU0474,Male,3.6,88.1,High School,Yes,Completed,58,64,68.0,63.33,Average
+STU0475,Male,1.4,77.2,High School,Yes,Not Completed,50,47,40.0,45.67,Needs Improvement
+STU0476,Male,2.5,87.0,Diploma,Yes,Completed,71,50,70.0,63.67,Average
+STU0477,Female,4.7,77.6,Master's,Yes,Completed,69,79,69.0,72.33,Good
+STU0478,Male,1.4,82.2,Master's,No,Not Completed,46,49,62.0,52.33,Average
+STU0479,Female,4.3,72.8,High School,Yes,Not Completed,50,64,51.0,55.0,Average
+STU0480,Male,3.9,83.9,Master's,Yes,Not Completed,54,77,57.0,62.67,Average
+STU0481,Female,2.8,96.6,Bachelor's,Yes,Completed,69,54,58.0,60.33,Average
+STU0482,Male,4.1,69.0,Bachelor's,Yes,Completed,71,69,62.0,67.33,Average
+STU0483,Female,6.2,100.0,Bachelor's,Yes,Completed,89,73,91.0,84.33,Excellent
+STU0484,Female,2.9,78.8,Diploma,No,Not Completed,41,47,50.0,46.0,Needs Improvement
+STU0485,Male,2.3,80.3,Diploma,Yes,Completed,49,66,58.0,57.67,Average
+STU0486,Female,2.9,90.7,Bachelor's,Yes,Not Completed,58,65,52.0,58.33,Average
+STU0487,Male,0.6,62.9,Bachelor's,Yes,Not Completed,42,46,58.0,48.67,Needs Improvement
+STU0488,Male,3.7,100.0,Master's,Yes,Not Completed,75,81,69.0,75.0,Good
+STU0489,Male,4.1,86.9,Master's,Yes,Not Completed,74,57,60.0,63.67,Average
+STU0490,Female,1.4,96.7,High School,Yes,Not Completed,46,58,50.0,51.33,Average
+STU0491,Male,3.0,80.6,Diploma,Yes,Not Completed,47,72,45.0,54.67,Average
+STU0492,Female,2.8,93.3,Diploma,Yes,Not Completed,70,71,59.0,66.67,Average
+STU0493,Female,2.8,83.8,Bachelor's,Yes,Not Completed,58,69,39.0,55.33,Average
+STU0494,Female,2.1,85.7,Bachelor's,Yes,Completed,70,54,62.0,62.0,Average
+STU0495,Female,2.4,66.3,Bachelor's,Yes,Not Completed,59,50,56.0,55.0,Average
+STU0496,Male,4.1,79.1,Master's,Yes,Completed,87,79,69.0,78.33,Good
+STU0497,Male,2.5,85.4,High School,Yes,Completed,63,70,67.0,66.67,Average
+STU0498,Male,2.8,79.8,Diploma,Yes,Completed,65,62,64.0,63.67,Average
+STU0499,Male,3.3,81.2,High School,Yes,Completed,60,74,66.0,66.67,Average
+STU0500,Female,4.0,90.2,Diploma,Yes,Not Completed,71,57,73.0,67.0,Average
+STU0501,Male,3.4,80.5,High School,Yes,Completed,65,61,55.0,60.33,Average
+STU0502,Female,4.6,80.8,High School,Yes,Completed,45,54,67.0,55.33,Average
+STU0503,Male,3.6,86.0,Diploma,Yes,Completed,65,74,91.0,76.67,Good
+STU0504,Male,3.7,75.6,Master's,No,Completed,58,68,84.0,70.0,Good
+STU0505,Male,1.9,81.1,High School,Yes,Not Completed,33,48,58.0,46.33,Needs Improvement
+STU0506,Female,3.6,89.1,Diploma,Yes,Completed,74,81,66.0,73.67,Good
+STU0507,Female,1.6,94.0,High School,Yes,Completed,53,74,63.0,63.33,Average
+STU0508,Male,3.7,75.4,High School,Yes,Not Completed,52,64,57.0,57.67,Average
+STU0509,Female,1.9,85.0,Bachelor's,No,Not Completed,60,52,58.0,56.67,Average
+STU0510,Male,3.4,65.0,High School,No,Completed,53,67,57.0,59.0,Average
+STU0511,Female,1.7,89.7,Master's,Yes,Not Completed,46,67,38.0,50.33,Average
+STU0512,Male,3.1,84.0,Bachelor's,Yes,Not Completed,71,48,60.0,59.67,Average
+STU0513,Female,1.4,94.1,Bachelor's,No,Not Completed,59,57,52.0,56.0,Average
+STU0514,Female,3.8,84.4,Bachelor's,Yes,Completed,52,63,82.0,65.67,Average
+STU0515,Male,1.0,77.5,Master's,Yes,Not Completed,44,67,53.0,54.67,Average
+STU0516,Female,4.2,91.0,Master's,Yes,Not Completed,67,62,67.0,65.33,Average
+STU0517,Female,3.4,71.2,High School,Yes,Completed,72,65,57.0,64.67,Average
+STU0518,Female,6.1,65.6,Master's,No,Not Completed,59,69,74.0,67.33,Average
+STU0519,Female,5.5,88.0,Bachelor's,Yes,Completed,70,75,80.0,75.0,Good
+STU0520,Male,1.6,75.7,Bachelor's,Yes,Completed,57,68,47.0,57.33,Average
+STU0521,Male,6.0,100.0,Diploma,Yes,Not Completed,85,68,76.0,76.33,Good
+STU0522,Male,3.7,80.5,Master's,No,Completed,68,64,57.0,63.0,Average
+STU0523,Female,3.2,80.1,High School,Yes,Completed,60,70,52.0,60.67,Average
+STU0524,Male,0.8,67.0,High School,No,Not Completed,53,46,45.0,48.0,Needs Improvement
+STU0525,Male,1.2,81.2,Diploma,Yes,Completed,59,58,51.0,56.0,Average
+STU0526,Female,3.6,82.4,Bachelor's,Yes,Not Completed,52,61,69.0,60.67,Average
+STU0527,Female,2.2,75.2,Bachelor's,No,Not Completed,50,49,40.0,46.33,Needs Improvement
+STU0528,Male,2.9,100.0,Master's,Yes,Completed,66,67,58.0,63.67,Average
+STU0529,Female,3.0,81.8,Diploma,Yes,Completed,57,46,52.0,51.67,Average
+STU0530,Male,1.2,88.7,High School,Yes,Not Completed,46,56,41.0,47.67,Needs Improvement
+STU0531,Female,3.9,91.4,High School,Yes,Completed,61,88,75.0,74.67,Good
+STU0532,Female,0.6,98.5,Master's,No,Not Completed,65,57,52.0,58.0,Average
+STU0533,Male,3.6,100.0,Diploma,No,Completed,65,65,59.0,63.0,Average
+STU0534,Male,3.7,89.2,Diploma,Yes,Not Completed,69,71,73.0,71.0,Good
+STU0535,Male,5.4,74.2,High School,Yes,Completed,89,63,73.0,75.0,Good
+STU0536,Female,2.4,78.4,High School,Yes,Not Completed,67,48,55.0,56.67,Average
+STU0537,Male,2.4,83.2,Bachelor's,Yes,Completed,70,66,73.0,69.67,Good
+STU0538,Male,0.9,93.1,Bachelor's,Yes,Completed,48,55,69.0,57.33,Average
+STU0539,Male,1.4,91.4,High School,Yes,Not Completed,46,55,49.0,50.0,Average
+STU0540,Male,3.0,76.6,High School,Yes,Completed,57,60,69.0,62.0,Average
+STU0541,Female,3.7,84.6,High School,Yes,Completed,72,85,51.0,69.33,Good
+STU0542,Female,3.0,74.5,Bachelor's,Yes,Not Completed,49,59,59.0,55.67,Average
+STU0543,Male,4.8,77.6,Master's,Yes,Not Completed,73,76,80.0,76.33,Good
+STU0544,Male,3.2,90.5,Diploma,Yes,Completed,76,68,63.0,69.0,Average
+STU0545,Female,1.4,94.6,High School,Yes,Not Completed,40,41,47.0,42.67,Needs Improvement
+STU0546,Male,2.5,80.6,High School,Yes,Not Completed,55,39,47.0,47.0,Needs Improvement
+STU0547,Male,2.6,96.2,High School,Yes,Not Completed,62,59,53.0,58.0,Average
+STU0548,Male,1.7,94.1,Bachelor's,Yes,Completed,66,71,65.0,67.33,Average
+STU0549,Female,1.1,74.8,Bachelor's,Yes,Completed,41,66,53.0,53.33,Average
+STU0550,Female,3.6,62.2,High School,Yes,Not Completed,57,53,59.0,56.33,Average
+STU0551,Male,4.6,71.2,High School,Yes,Completed,52,68,74.0,64.67,Average
+STU0552,Female,3.0,76.8,Master's,Yes,Not Completed,66,58,57.0,60.33,Average
+STU0553,Female,2.4,80.1,High School,Yes,Not Completed,56,62,59.0,59.0,Average
+STU0554,Female,1.8,94.6,Diploma,Yes,Completed,62,71,60.0,64.33,Average
+STU0555,Female,3.2,87.5,High School,Yes,Not Completed,45,64,64.0,57.67,Average
+STU0556,Male,3.0,79.6,High School,Yes,Completed,69,51,65.0,61.67,Average
+STU0557,Female,3.6,96.1,Diploma,Yes,Completed,60,83,66.0,69.67,Good
+STU0558,Female,2.6,83.0,Bachelor's,Yes,Completed,52,70,82.0,68.0,Average
+STU0559,Female,4.5,70.9,Bachelor's,Yes,Not Completed,71,67,57.0,65.0,Average
+STU0560,Male,2.6,88.9,High School,Yes,Not Completed,63,60,54.0,59.0,Average
+STU0561,Male,3.1,86.7,Master's,Yes,Completed,69,68,69.0,68.67,Average
+STU0562,Male,2.0,94.1,High School,Yes,Not Completed,45,64,60.0,56.33,Average
+STU0563,Male,4.4,60.1,Bachelor's,Yes,Completed,76,65,71.0,70.67,Good
+STU0564,Female,2.3,89.7,Bachelor's,Yes,Completed,75,69,65.0,69.67,Good
+STU0565,Male,4.7,98.9,High School,Yes,Not Completed,60,61,74.0,65.0,Average
+STU0566,Male,1.3,83.8,High School,Yes,Completed,56,59,52.0,55.67,Average
+STU0567,Male,2.7,80.6,Bachelor's,No,Completed,67,67,66.0,66.67,Average
+STU0568,Male,3.9,68.2,High School,Yes,Completed,70,57,67.0,64.67,Average
+STU0569,Male,4.3,86.2,Diploma,Yes,Completed,82,82,82.0,82.0,Good
+STU0570,Male,3.2,93.6,Bachelor's,Yes,Completed,75,70,73.0,72.67,Good
+STU0571,Female,3.5,96.9,Bachelor's,Yes,Completed,63,64,64.0,63.67,Average
+STU0572,Female,1.8,69.8,Master's,Yes,Completed,56,61,60.0,59.0,Average
+STU0573,Male,2.6,75.8,Master's,Yes,Completed,56,79,62.0,65.67,Average
+STU0574,Female,1.6,77.1,High School,Yes,Completed,62,56,59.0,59.0,Average
+STU0575,Female,3.8,85.4,High School,Yes,Completed,56,72,55.0,61.0,Average
+STU0576,Male,2.0,78.0,Bachelor's,Yes,Completed,43,62,54.0,53.0,Average
+STU0577,Female,2.4,72.1,Bachelor's,Yes,Not Completed,45,70,48.0,54.33,Average
+STU0578,Male,1.1,84.1,Bachelor's,Yes,Completed,58,50,46.0,51.33,Average
+STU0579,Male,2.9,77.5,High School,Yes,Completed,49,74,57.0,60.0,Average
+STU0580,Female,2.6,82.9,High School,Yes,Completed,68,62,59.0,63.0,Average
+STU0581,Female,1.7,96.5,High School,Yes,Not Completed,60,48,49.0,52.33,Average
+STU0582,Female,3.3,89.6,Bachelor's,Yes,Not Completed,61,72,60.0,64.33,Average
+STU0583,Male,3.0,70.3,Bachelor's,Yes,Not Completed,59,51,40.0,50.0,Average
+STU0584,Male,1.8,85.3,Bachelor's,Yes,Completed,57,77,77.0,70.33,Good
+STU0585,Female,2.1,90.8,High School,Yes,Not Completed,66,51,49.0,55.33,Average
+STU0586,Male,2.2,78.6,Bachelor's,Yes,Not Completed,60,49,61.0,56.67,Average
+STU0587,Female,2.8,78.6,Master's,Yes,Completed,45,60,63.0,56.0,Average
+STU0588,Male,2.4,77.4,High School,No,Completed,62,62,71.0,65.0,Average
+STU0589,Male,1.9,86.6,Bachelor's,Yes,Completed,50,66,66.0,60.67,Average
+STU0590,Male,2.8,72.7,High School,Yes,Not Completed,46,61,56.0,54.33,Average
+STU0591,Male,3.1,79.5,Diploma,Yes,Completed,71,69,81.0,73.67,Good
+STU0592,Male,3.1,77.3,Master's,Yes,Not Completed,59,58,56.0,57.67,Average
+STU0593,Female,1.2,97.9,Bachelor's,No,Completed,47,63,59.0,56.33,Average
+STU0594,Male,1.6,87.9,High School,Yes,Not Completed,63,48,49.0,53.33,Average
+STU0595,Male,2.8,70.6,Bachelor's,Yes,Not Completed,57,59,58.0,58.0,Average
+STU0596,Female,3.5,81.1,Master's,Yes,Completed,58,87,63.0,69.33,Good
+STU0597,Female,4.9,95.8,High School,Yes,Not Completed,69,67,71.0,69.0,Average
+STU0598,Female,3.2,87.1,Bachelor's,Yes,Not Completed,71,63,60.0,64.67,Average
+STU0599,Male,0.8,83.4,Master's,No,Completed,51,56,57.0,54.67,Average
+STU0600,Female,3.4,83.3,Diploma,Yes,Not Completed,60,48,41.0,49.67,Average
+STU0601,Male,5.3,82.8,Bachelor's,Yes,Completed,71,58,76.0,68.33,Average
+STU0602,Female,3.5,72.7,High School,Yes,Completed,61,51,51.0,54.33,Average
+STU0603,Male,0.5,91.2,High School,Yes,Not Completed,50,55,45.0,50.0,Average
+STU0604,Male,2.3,97.1,High School,Yes,Completed,68,68,57.0,64.33,Average
+STU0605,Male,2.6,92.8,Master's,Yes,Completed,63,82,62.0,69.0,Average
+STU0606,Male,3.3,72.8,High School,Yes,Completed,61,72,61.0,64.67,Average
+STU0607,Male,1.2,77.8,High School,Yes,Completed,60,58,53.0,57.0,Average
+STU0608,Male,2.3,87.9,Master's,Yes,Completed,67,67,58.0,64.0,Average
+STU0609,Female,3.0,79.8,High School,Yes,Not Completed,53,59,51.0,54.33,Average
+STU0610,Male,1.5,74.3,High School,Yes,Completed,56,65,58.0,59.67,Average
+STU0611,Female,2.3,81.4,High School,No,Not Completed,36,57,43.0,45.33,Needs Improvement
+STU0612,Female,3.9,80.7,High School,Yes,Completed,59,52,56.0,55.67,Average
+STU0613,Female,1.0,88.3,Bachelor's,Yes,Not Completed,61,45,56.0,54.0,Average
+STU0614,Male,3.6,78.2,Master's,Yes,Completed,71,75,77.0,74.33,Good
+STU0615,Male,4.1,95.3,Bachelor's,Yes,Not Completed,49,63,66.0,59.33,Average
+STU0616,Male,1.8,76.9,High School,Yes,Completed,55,66,60.0,60.33,Average
+STU0617,Male,2.4,75.1,Master's,Yes,Not Completed,68,61,62.0,63.67,Average
+STU0618,Female,2.3,82.4,Bachelor's,Yes,Completed,69,63,67.0,66.33,Average
+STU0619,Female,3.3,63.1,Master's,No,Not Completed,57,64,60.0,60.33,Average
+STU0620,Male,2.5,69.5,Diploma,No,Completed,58,50,51.0,53.0,Average
+STU0621,Male,3.0,72.3,Bachelor's,No,Not Completed,56,63,57.0,58.67,Average
+STU0622,Female,1.3,81.1,Bachelor's,Yes,Not Completed,46,47,39.0,44.0,Needs Improvement
+STU0623,Female,2.8,87.8,Bachelor's,Yes,Not Completed,66,68,69.0,67.67,Average
+STU0624,Male,2.8,80.1,Diploma,Yes,Completed,61,64,51.0,58.67,Average
+STU0625,Female,5.6,87.7,High School,No,Completed,66,63,79.0,69.33,Good
+STU0626,Female,2.3,86.2,Master's,Yes,Not Completed,41,62,64.0,55.67,Average
+STU0627,Male,2.2,72.0,High School,Yes,Completed,48,69,52.0,56.33,Average
+STU0628,Female,1.5,72.0,High School,Yes,Completed,51,49,52.0,50.67,Average
+STU0629,Female,3.7,73.5,High School,No,Not Completed,61,51,55.0,55.67,Average
+STU0630,Male,2.2,65.9,Bachelor's,No,Not Completed,44,72,55.0,57.0,Average
+STU0631,Female,2.4,71.1,Diploma,Yes,Completed,75,46,66.0,62.33,Average
+STU0632,Male,3.8,85.0,Bachelor's,Yes,Not Completed,60,62,78.0,66.67,Average
+STU0633,Female,2.6,76.4,High School,Yes,Completed,66,61,54.0,60.33,Average
+STU0634,Male,5.3,71.0,High School,Yes,Completed,71,66,67.0,68.0,Average
+STU0635,Male,3.9,75.3,High School,Yes,Not Completed,51,70,58.0,59.67,Average
+STU0636,Female,1.4,84.1,Bachelor's,Yes,Completed,52,67,46.0,55.0,Average
+STU0637,Male,0.3,91.8,Bachelor's,Yes,Not Completed,66,63,58.0,62.33,Average
+STU0638,Female,3.0,73.9,Diploma,Yes,Completed,56,42,66.0,54.67,Average
+STU0639,Male,3.0,82.4,Bachelor's,Yes,Completed,85,70,69.0,74.67,Good
+STU0640,Female,2.2,92.3,Master's,Yes,Not Completed,54,61,58.0,57.67,Average
+STU0641,Female,2.5,92.9,Master's,Yes,Not Completed,69,62,57.0,62.67,Average
+STU0642,Female,3.7,80.2,Master's,Yes,Not Completed,67,52,73.0,64.0,Average
+STU0643,Female,4.2,83.4,High School,No,Not Completed,72,69,56.0,65.67,Average
+STU0644,Female,5.0,70.6,High School,Yes,Not Completed,50,68,62.0,60.0,Average
+STU0645,Female,5.2,91.8,High School,Yes,Completed,75,73,77.0,75.0,Good
+STU0646,Male,3.7,87.3,Master's,Yes,Completed,76,72,64.0,70.67,Good
+STU0647,Female,4.3,100.0,Bachelor's,Yes,Completed,88,71,78.0,79.0,Good
+STU0648,Male,4.7,71.7,Diploma,Yes,Completed,76,67,80.0,74.33,Good
+STU0649,Female,2.5,71.7,Diploma,Yes,Completed,61,61,57.0,59.67,Average
+STU0650,Male,2.6,81.8,Diploma,Yes,Completed,68,55,41.0,54.67,Average
+STU0651,Female,3.6,88.9,Master's,No,Not Completed,78,63,62.0,67.67,Average
+STU0652,Male,1.2,91.0,Bachelor's,Yes,Not Completed,38,66,45.0,49.67,Average
+STU0653,Male,3.4,85.8,Diploma,Yes,Not Completed,48,70,64.0,60.67,Average
+STU0654,Male,3.4,72.9,High School,Yes,Not Completed,64,70,75.0,69.67,Good
+STU0655,Female,3.1,77.1,Diploma,Yes,Not Completed,50,63,57.0,56.67,Average
+STU0656,Female,2.5,68.1,Master's,Yes,Completed,60,65,60.0,61.67,Average
+STU0657,Male,4.0,79.3,High School,Yes,Completed,59,60,71.0,63.33,Average
+STU0658,Male,2.2,95.3,Diploma,No,Completed,64,73,60.0,65.67,Average
+STU0659,Female,4.3,90.8,Master's,Yes,Completed,70,69,76.0,71.67,Good
+STU0660,Male,3.8,70.2,High School,Yes,Completed,65,69,65.0,66.33,Average
+STU0661,Female,3.4,87.2,High School,No,Not Completed,51,69,63.0,61.0,Average
+STU0662,Female,2.7,87.3,High School,Yes,Completed,63,80,55.0,66.0,Average
+STU0663,Female,3.2,94.8,Bachelor's,No,Completed,53,81,76.0,70.0,Good
+STU0664,Male,3.0,80.6,Diploma,Yes,Not Completed,47,66,69.0,60.67,Average
+STU0665,Male,4.9,82.9,Bachelor's,No,Not Completed,63,60,65.0,62.67,Average
+STU0666,Female,1.5,93.2,Master's,Yes,Completed,64,60,62.0,62.0,Average
+STU0667,Female,3.1,81.6,Diploma,Yes,Completed,59,63,80.0,67.33,Average
+STU0668,Female,2.3,84.5,High School,Yes,Completed,64,65,68.0,65.67,Average
+STU0669,Male,6.1,79.6,High School,No,Completed,95,61,58.0,71.33,Good
+STU0670,Male,3.8,93.8,Bachelor's,Yes,Completed,68,71,64.0,67.67,Average
+STU0671,Male,3.5,78.2,Bachelor's,Yes,Not Completed,55,64,72.0,63.67,Average
+STU0672,Female,2.5,75.4,Diploma,Yes,Completed,66,61,68.0,65.0,Average
+STU0673,Female,4.0,82.5,Bachelor's,No,Completed,64,75,71.0,70.0,Good
+STU0674,Female,1.5,76.3,Bachelor's,Yes,Completed,56,69,65.0,63.33,Average
+STU0675,Female,4.1,90.6,Diploma,Yes,Completed,70,75,87.0,77.33,Good
+STU0676,Male,2.7,64.3,Bachelor's,Yes,Completed,62,68,72.0,67.33,Average
+STU0677,Female,4.5,72.1,Master's,Yes,Completed,70,79,57.0,68.67,Average
+STU0678,Female,5.5,69.7,Master's,Yes,Not Completed,86,81,82.0,83.0,Good
+STU0679,Male,2.7,81.5,High School,Yes,Completed,65,68,48.0,60.33,Average
+STU0680,Male,2.7,67.5,Diploma,Yes,Completed,66,49,65.0,60.0,Average
+STU0681,Male,2.8,57.1,Bachelor's,Yes,Not Completed,72,53,71.0,65.33,Average
+STU0682,Male,1.9,84.9,High School,Yes,Not Completed,48,42,41.0,43.67,Needs Improvement
+STU0683,Male,2.4,83.7,High School,Yes,Not Completed,66,43,56.0,55.0,Average
+STU0684,Male,3.9,79.7,High School,Yes,Completed,71,71,62.0,68.0,Average
+STU0685,Male,2.9,68.5,High School,Yes,Completed,73,69,71.0,71.0,Good
+STU0686,Male,2.0,73.7,High School,Yes,Not Completed,41,60,38.0,46.33,Needs Improvement
+STU0687,Male,2.7,89.3,High School,Yes,Not Completed,75,59,52.0,62.0,Average
+STU0688,Female,1.4,81.5,Bachelor's,Yes,Not Completed,50,41,44.0,45.0,Needs Improvement
+STU0689,Male,3.4,89.6,Bachelor's,Yes,Completed,66,71,56.0,64.33,Average
+STU0690,Male,1.0,85.0,Master's,Yes,Completed,66,67,49.0,60.67,Average
+STU0691,Female,3.2,78.4,Master's,Yes,Not Completed,75,50,46.0,57.0,Average
+STU0692,Female,3.7,89.2,Master's,Yes,Completed,86,58,67.0,70.33,Good
+STU0693,Male,2.9,73.0,High School,No,Completed,66,65,62.0,64.33,Average
+STU0694,Male,1.8,72.5,Diploma,Yes,Completed,63,55,59.0,59.0,Average
+STU0695,Female,1.3,85.0,Master's,Yes,Not Completed,50,56,62.0,56.0,Average
+STU0696,Female,3.5,86.8,High School,Yes,Not Completed,59,58,67.0,61.33,Average
+STU0697,Male,3.7,81.8,Bachelor's,Yes,Completed,64,69,69.0,67.33,Average
+STU0698,Female,3.6,88.8,Bachelor's,Yes,Completed,53,58,67.0,59.33,Average
+STU0699,Male,3.0,89.8,High School,Yes,Not Completed,60,65,42.0,55.67,Average
+STU0700,Male,2.0,95.0,High School,Yes,Not Completed,73,61,47.0,60.33,Average
+STU0701,Female,4.4,83.2,High School,Yes,Completed,72,72,62.0,68.67,Average
+STU0702,Male,4.2,86.9,High School,Yes,Completed,69,64,52.0,61.67,Average
+STU0703,Male,2.8,67.5,High School,Yes,Completed,57,60,54.0,57.0,Average
+STU0704,Female,4.5,74.7,Bachelor's,Yes,Completed,62,74,62.0,66.0,Average
+STU0705,Female,2.6,73.6,Diploma,Yes,Completed,61,65,61.0,62.33,Average
+STU0706,Male,2.9,84.9,High School,Yes,Completed,63,62,76.0,67.0,Average
+STU0707,Male,2.4,72.1,High School,Yes,Not Completed,42,59,53.0,51.33,Average
+STU0708,Male,3.8,100.0,Diploma,Yes,Completed,62,72,66.0,66.67,Average
+STU0709,Male,3.8,84.7,High School,Yes,Not Completed,54,55,68.0,59.0,Average
+STU0710,Female,2.4,71.5,Diploma,Yes,Completed,42,64,60.0,55.33,Average
+STU0711,Male,2.1,79.5,Diploma,No,Not Completed,59,55,52.0,55.33,Average
+STU0712,Male,2.8,87.8,Bachelor's,Yes,Not Completed,68,60,51.0,59.67,Average
+STU0713,Female,3.6,81.4,Bachelor's,Yes,Completed,59,81,56.0,65.33,Average
+STU0714,Female,2.3,83.3,Master's,Yes,Not Completed,56,56,55.0,55.67,Average
+STU0715,Female,2.0,76.7,Diploma,Yes,Not Completed,40,53,51.0,48.0,Needs Improvement
+STU0716,Female,5.2,64.4,Bachelor's,Yes,Not Completed,70,60,62.0,64.0,Average
+STU0717,Female,2.0,88.0,Diploma,Yes,Not Completed,44,52,58.0,51.33,Average
+STU0718,Male,2.9,80.0,High School,Yes,Completed,63,74,52.0,63.0,Average
+STU0719,Male,0.8,77.6,Bachelor's,Yes,Completed,46,72,57.0,58.33,Average
+STU0720,Female,3.1,71.6,Diploma,Yes,Completed,60,89,71.0,73.33,Good
+STU0721,Female,2.9,64.3,Master's,Yes,Not Completed,54,62,61.0,59.0,Average
+STU0722,Female,3.6,86.3,Diploma,Yes,Completed,62,66,61.0,63.0,Average
+STU0723,Female,3.6,80.8,Bachelor's,Yes,Not Completed,44,48,62.0,51.33,Average
+STU0724,Female,3.1,85.4,High School,Yes,Not Completed,45,79,48.0,57.33,Average
+STU0725,Male,3.5,80.9,Master's,No,Not Completed,68,64,61.0,64.33,Average
+STU0726,Female,3.6,79.3,High School,Yes,Completed,66,59,53.0,59.33,Average
+STU0727,Female,3.9,66.0,Bachelor's,Yes,Completed,60,71,71.0,67.33,Average
+STU0728,Male,3.1,77.8,Diploma,Yes,Completed,56,54,62.0,57.33,Average
+STU0729,Female,1.3,69.1,Diploma,No,Not Completed,61,59,34.0,51.33,Average
+STU0730,Female,4.8,73.5,Master's,Yes,Completed,43,70,76.0,63.0,Average
+STU0731,Female,2.7,68.0,High School,Yes,Completed,71,58,60.0,63.0,Average
+STU0732,Female,,89.8,Diploma,Yes,Completed,59,54,53.0,55.33,Average
+STU0733,Male,2.7,83.4,High School,Yes,Completed,43,47,66.0,52.0,Average
+STU0734,Male,4.1,76.3,Master's,No,Completed,54,63,69.0,62.0,Average
+STU0735,Female,0.3,97.2,Bachelor's,No,Not Completed,52,49,52.0,51.0,Average
+STU0736,Male,0.9,75.3,High School,Yes,Not Completed,28,51,50.0,43.0,Needs Improvement
+STU0737,Female,1.5,73.1,High School,Yes,Completed,51,55,51.0,52.33,Average
+STU0738,Female,3.1,74.1,High School,Yes,Completed,55,59,65.0,59.67,Average
+STU0739,Male,2.9,83.3,Diploma,Yes,Not Completed,55,77,54.0,62.0,Average
+STU0740,Male,5.5,58.8,Bachelor's,Yes,Not Completed,61,61,75.0,65.67,Average
+STU0741,Female,2.7,83.3,High School,Yes,Completed,51,68,61.0,60.0,Average
+STU0742,Female,1.8,74.4,Bachelor's,Yes,Completed,61,71,63.0,65.0,Average
+STU0743,Female,4.4,86.0,High School,Yes,Not Completed,51,63,68.0,60.67,Average
+STU0744,Male,3.0,90.5,Bachelor's,Yes,Not Completed,69,61,58.0,62.67,Average
+STU0745,Female,4.4,85.1,Diploma,Yes,Completed,57,65,76.0,66.0,Average
+STU0746,Male,3.2,78.1,Bachelor's,Yes,Not Completed,68,61,47.0,58.67,Average
+STU0747,Male,2.7,82.0,High School,Yes,Not Completed,47,55,47.0,49.67,Average
+STU0748,Female,1.6,96.9,Diploma,Yes,Completed,64,62,50.0,58.67,Average
+STU0749,Male,2.5,96.5,Diploma,No,Completed,72,65,65.0,67.33,Average
+STU0750,Female,2.7,82.1,High School,Yes,Not Completed,67,48,51.0,55.33,Average
+STU0751,Male,4.9,83.4,High School,Yes,Not Completed,62,71,73.0,68.67,Average
+STU0752,Male,3.5,94.9,High School,Yes,Not Completed,55,73,60.0,62.67,Average
+STU0753,Female,1.4,68.2,Bachelor's,Yes,Not Completed,65,50,21.0,45.33,Needs Improvement
+STU0754,Male,3.7,83.7,High School,Yes,Completed,64,70,66.0,66.67,Average
+STU0755,Male,1.3,76.0,High School,Yes,Not Completed,50,47,45.0,47.33,Needs Improvement
+STU0756,Female,4.1,76.0,Diploma,Yes,Completed,49,80,72.0,67.0,Average
+STU0757,Male,2.3,89.2,Master's,Yes,Not Completed,59,71,55.0,61.67,Average
+STU0758,Female,3.8,82.1,High School,Yes,Not Completed,58,64,76.0,66.0,Average
+STU0759,Male,3.0,83.4,Diploma,Yes,Completed,63,75,67.0,68.33,Average
+STU0760,Female,4.9,86.7,Diploma,Yes,Completed,74,58,64.0,65.33,Average
+STU0761,Female,2.5,90.0,High School,Yes,Not Completed,63,74,61.0,66.0,Average
+STU0762,Male,3.3,90.7,Bachelor's,No,Completed,80,83,65.0,76.0,Good
+STU0763,Female,1.4,96.4,Bachelor's,Yes,Not Completed,57,61,61.0,59.67,Average
+STU0764,Male,1.2,66.6,Master's,Yes,Completed,41,59,55.0,51.67,Average
+STU0765,Male,2.5,64.6,Master's,Yes,Not Completed,59,54,65.0,59.33,Average
+STU0766,Male,3.0,100.0,Bachelor's,Yes,Not Completed,74,60,54.0,62.67,Average
+STU0767,Male,4.9,79.1,High School,Yes,Completed,65,66,67.0,66.0,Average
+STU0768,Male,2.5,83.0,Bachelor's,Yes,Completed,59,65,57.0,60.33,Average
+STU0769,Female,3.8,68.6,Bachelor's,Yes,Not Completed,72,63,63.0,66.0,Average
+STU0770,Female,3.4,75.3,High School,Yes,Completed,67,60,61.0,62.67,Average
+STU0771,Male,3.1,87.9,High School,No,Completed,58,73,63.0,64.67,Average
+STU0772,Male,6.3,82.5,Bachelor's,Yes,Not Completed,81,93,77.0,83.67,Good
+STU0773,Male,3.2,76.3,High School,Yes,Not Completed,50,57,55.0,54.0,Average
+STU0774,Male,4.1,70.0,Master's,Yes,Not Completed,57,70,65.0,64.0,Average
+STU0775,Female,0.3,91.5,Bachelor's,Yes,Not Completed,35,68,60.0,54.33,Average
+STU0776,Male,5.7,57.8,Bachelor's,Yes,Completed,59,58,77.0,64.67,Average
+STU0777,Female,1.7,86.2,High School,Yes,Completed,50,70,46.0,55.33,Average
+STU0778,Female,2.2,72.8,High School,Yes,Completed,57,54,60.0,57.0,Average
+STU0779,Male,4.0,63.0,Bachelor's,Yes,Not Completed,53,48,69.0,56.67,Average
+STU0780,Male,1.0,78.5,Master's,Yes,Completed,36,51,51.0,46.0,Needs Improvement
+STU0781,Male,2.6,76.5,Bachelor's,Yes,Completed,62,65,83.0,70.0,Good
+STU0782,Male,0.7,68.0,High School,Yes,Not Completed,35,47,57.0,46.33,Needs Improvement
+STU0783,Male,2.9,68.5,High School,No,Completed,52,51,55.0,52.67,Average
+STU0784,Male,5.3,79.6,Bachelor's,Yes,Not Completed,83,72,69.0,74.67,Good
+STU0785,Female,2.9,93.1,Diploma,Yes,Not Completed,54,57,61.0,57.33,Average
+STU0786,Male,2.5,87.0,Master's,Yes,Not Completed,57,58,46.0,53.67,Average
+STU0787,Male,1.1,100.0,High School,No,Not Completed,66,35,62.0,54.33,Average
+STU0788,Female,1.7,87.6,Bachelor's,Yes,Completed,68,79,61.0,69.33,Good
+STU0789,Male,0.3,77.0,Diploma,Yes,Completed,65,58,58.0,60.33,Average
+STU0790,Female,4.6,86.8,High School,Yes,Completed,62,76,57.0,65.0,Average
+STU0791,Female,3.0,74.4,High School,Yes,Completed,71,58,48.0,59.0,Average
+STU0792,Male,2.2,94.1,Bachelor's,Yes,Not Completed,61,53,39.0,51.0,Average
+STU0793,Male,2.7,90.8,Bachelor's,Yes,Not Completed,65,69,64.0,66.0,Average
+STU0794,Female,3.1,90.9,Diploma,Yes,Not Completed,59,53,51.0,54.33,Average
+STU0795,Male,3.7,84.9,High School,Yes,Completed,56,75,64.0,65.0,Average
+STU0796,Female,0.3,76.0,Bachelor's,Yes,Not Completed,59,57,61.0,59.0,Average
+STU0797,Female,3.4,93.5,Bachelor's,No,Completed,71,67,52.0,63.33,Average
+STU0798,Male,3.1,81.0,High School,Yes,Not Completed,49,75,58.0,60.67,Average
+STU0799,Male,1.7,83.5,High School,No,Not Completed,37,56,31.0,41.33,Needs Improvement
+STU0800,Male,1.6,80.1,Diploma,Yes,Completed,50,55,39.0,48.0,Needs Improvement
+STU0801,Male,3.0,74.7,Diploma,Yes,Not Completed,46,41,57.0,48.0,Needs Improvement
+STU0802,Male,1.9,80.4,Diploma,Yes,Not Completed,71,46,56.0,57.67,Average
+STU0803,Female,3.7,74.2,High School,Yes,Not Completed,69,58,59.0,62.0,Average
+STU0804,Male,4.2,72.0,Bachelor's,Yes,Not Completed,64,69,58.0,63.67,Average
+STU0805,Male,4.2,72.9,Diploma,No,Completed,59,79,55.0,64.33,Average
+STU0806,Female,4.1,79.2,High School,Yes,Not Completed,60,56,55.0,57.0,Average
+STU0807,Male,2.1,81.5,Bachelor's,Yes,Not Completed,58,57,41.0,52.0,Average
+STU0808,Male,2.5,77.5,Bachelor's,Yes,Not Completed,72,57,57.0,62.0,Average
+STU0809,Male,3.8,82.8,Master's,Yes,Completed,66,50,68.0,61.33,Average
+STU0810,Female,2.3,92.7,High School,Yes,Not Completed,58,53,69.0,60.0,Average
+STU0811,Male,1.5,79.9,Diploma,Yes,Not Completed,52,47,49.0,49.33,Average
+STU0812,Male,0.9,85.8,High School,Yes,Completed,40,56,60.0,52.0,Average
+STU0813,Female,3.1,77.0,Diploma,Yes,Completed,60,58,51.0,56.33,Average
+STU0814,Female,3.3,79.9,High School,Yes,Not Completed,67,58,59.0,61.33,Average
+STU0815,Male,4.3,70.9,High School,Yes,Not Completed,69,56,62.0,62.33,Average
+STU0816,Female,3.5,72.9,High School,No,Completed,43,50,64.0,52.33,Average
+STU0817,Male,3.3,71.6,High School,Yes,Completed,50,75,56.0,60.33,Average
+STU0818,Male,3.1,51.4,High School,Yes,Not Completed,36,61,37.0,44.67,Needs Improvement
+STU0819,Male,2.8,61.5,High School,Yes,Not Completed,50,50,38.0,46.0,Needs Improvement
+STU0820,Male,2.6,100.0,High School,Yes,Not Completed,63,61,66.0,63.33,Average
+STU0821,Female,3.0,59.1,Bachelor's,Yes,Completed,62,76,58.0,65.33,Average
+STU0822,Male,3.1,83.9,Master's,No,Not Completed,69,55,56.0,60.0,Average
+STU0823,Male,1.6,68.1,Master's,Yes,Not Completed,46,46,39.0,43.67,Needs Improvement
+STU0824,Female,4.5,97.2,Master's,Yes,Not Completed,74,68,73.0,71.67,Good
+STU0825,Male,2.5,67.7,High School,No,Completed,57,47,45.0,49.67,Average
+STU0826,Female,0.7,90.3,High School,No,Not Completed,44,50,45.0,46.33,Needs Improvement
+STU0827,Male,5.0,74.8,Diploma,Yes,Not Completed,49,70,68.0,62.33,Average
+STU0828,Male,2.0,95.0,Bachelor's,Yes,Not Completed,59,59,48.0,55.33,Average
+STU0829,Male,4.1,80.2,High School,Yes,Not Completed,65,54,57.0,58.67,Average
+STU0830,Female,1.3,93.5,Diploma,Yes,Completed,47,58,52.0,52.33,Average
+STU0831,Male,2.3,78.4,High School,Yes,Not Completed,58,53,50.0,53.67,Average
+STU0832,Female,2.7,99.6,High School,No,Completed,64,72,66.0,67.33,Average
+STU0833,Female,2.6,100.0,Diploma,No,Not Completed,45,63,50.0,52.67,Average
+STU0834,Male,3.0,100.0,Master's,Yes,Completed,75,76,62.0,71.0,Good
+STU0835,Male,1.3,100.0,High School,Yes,Not Completed,63,57,61.0,60.33,Average
+STU0836,Female,3.1,79.4,Bachelor's,Yes,Completed,61,71,50.0,60.67,Average
+STU0837,Female,2.1,98.2,Diploma,Yes,Not Completed,64,72,53.0,63.0,Average
+STU0838,Female,2.8,89.4,Bachelor's,Yes,Not Completed,65,66,66.0,65.67,Average
+STU0839,Female,1.7,79.6,High School,Yes,Completed,47,48,50.0,48.33,Needs Improvement
+STU0840,Female,2.8,73.5,High School,Yes,Not Completed,61,63,50.0,58.0,Average
+STU0841,Male,0.4,90.9,Bachelor's,Yes,Not Completed,38,45,53.0,45.33,Needs Improvement
+STU0842,Female,4.7,95.1,Master's,Yes,Not Completed,74,76,68.0,72.67,Good
+STU0843,Female,1.7,78.1,Bachelor's,Yes,Completed,57,62,54.0,57.67,Average
+STU0844,Male,3.0,76.4,Bachelor's,Yes,Completed,65,57,56.0,59.33,Average
+STU0845,Female,3.5,55.8,Diploma,Yes,Not Completed,60,48,57.0,55.0,Average
+STU0846,Male,5.9,100.0,High School,Yes,Not Completed,71,72,70.0,71.0,Good
+STU0847,Male,2.1,91.1,Diploma,Yes,Completed,58,67,54.0,59.67,Average
+STU0848,Male,1.5,72.1,High School,Yes,Not Completed,53,61,45.0,53.0,Average
+STU0849,Male,0.5,85.4,High School,Yes,Completed,67,52,43.0,54.0,Average
+STU0850,Male,2.7,60.3,Diploma,No,Not Completed,50,44,45.0,46.33,Needs Improvement
+STU0851,Male,3.9,66.8,Diploma,Yes,Completed,79,57,49.0,61.67,Average
+STU0852,Male,3.4,80.6,Diploma,Yes,Completed,55,68,74.0,65.67,Average
+STU0853,Male,2.5,62.4,Master's,Yes,Completed,60,71,66.0,65.67,Average
+STU0854,Male,3.5,76.9,Master's,Yes,Completed,59,66,61.0,62.0,Average
+STU0855,Male,2.6,92.4,Diploma,Yes,Completed,62,63,65.0,63.33,Average
+STU0856,Female,2.8,64.5,Diploma,Yes,Completed,46,79,63.0,62.67,Average
+STU0857,Female,0.7,78.7,High School,Yes,Not Completed,49,48,36.0,44.33,Needs Improvement
+STU0858,Male,4.6,76.3,Bachelor's,Yes,Not Completed,60,69,57.0,62.0,Average
+STU0859,Male,3.3,76.2,Bachelor's,Yes,Completed,61,67,65.0,64.33,Average
+STU0860,Male,2.9,84.0,Diploma,Yes,Not Completed,42,52,44.0,46.0,Needs Improvement
+STU0861,Male,1.1,67.8,Diploma,Yes,Completed,56,68,51.0,58.33,Average
+STU0862,Female,2.9,75.6,Master's,Yes,Completed,65,67,66.0,66.0,Average
+STU0863,Male,5.7,59.6,High School,Yes,Completed,68,71,77.0,72.0,Good
+STU0864,Female,2.2,71.4,High School,Yes,Not Completed,63,57,55.0,58.33,Average
+STU0865,Female,2.0,71.9,High School,Yes,Completed,47,53,52.0,50.67,Average
+STU0866,Male,4.2,66.4,High School,No,Completed,57,79,50.0,62.0,Average
+STU0867,Female,1.7,83.3,High School,Yes,Not Completed,62,43,39.0,48.0,Needs Improvement
+STU0868,Male,2.7,91.6,High School,Yes,Not Completed,48,71,49.0,56.0,Average
+STU0869,Male,3.7,73.5,Master's,Yes,Not Completed,86,69,56.0,70.33,Good
+STU0870,Male,2.0,86.8,High School,Yes,Not Completed,43,68,62.0,57.67,Average
+STU0871,Male,2.9,95.2,Bachelor's,Yes,Not Completed,51,81,64.0,65.33,Average
+STU0872,Female,2.6,93.5,Diploma,Yes,Not Completed,60,67,60.0,62.33,Average
+STU0873,Female,2.9,89.9,High School,Yes,Completed,68,67,77.0,70.67,Good
+STU0874,Female,3.6,82.3,Diploma,Yes,Completed,60,67,64.0,63.67,Average
+STU0875,Female,2.6,95.0,Bachelor's,Yes,Not Completed,62,70,61.0,64.33,Average
+STU0876,Male,3.6,82.4,Diploma,Yes,Completed,69,71,63.0,67.67,Average
+STU0877,Male,2.2,94.3,Bachelor's,Yes,Not Completed,62,74,42.0,59.33,Average
+STU0878,Female,3.4,82.7,Bachelor's,Yes,Not Completed,74,59,39.0,57.33,Average
+STU0879,Male,5.6,89.5,Bachelor's,No,Not Completed,64,78,54.0,65.33,Average
+STU0880,Female,2.5,76.7,Diploma,Yes,Not Completed,63,46,65.0,58.0,Average
+STU0881,Male,3.8,62.7,Diploma,No,Completed,61,75,58.0,64.67,Average
+STU0882,Male,2.8,100.0,High School,Yes,Completed,64,73,57.0,64.67,Average
+STU0883,Female,1.3,77.1,Master's,Yes,Not Completed,48,56,59.0,54.33,Average
+STU0884,Female,3.2,77.9,Master's,No,Not Completed,54,51,54.0,53.0,Average
+STU0885,Male,3.9,78.2,High School,Yes,Not Completed,51,51,53.0,51.67,Average
+STU0886,Male,2.0,92.7,Master's,Yes,Not Completed,77,66,70.0,71.0,Good
+STU0887,Male,5.1,76.3,High School,Yes,Not Completed,62,80,69.0,70.33,Good
+STU0888,Female,3.3,81.1,Master's,Yes,Not Completed,43,72,59.0,58.0,Average
+STU0889,Male,4.1,80.1,High School,Yes,Not Completed,52,54,77.0,61.0,Average
+STU0890,Female,1.9,79.9,Master's,Yes,Not Completed,75,55,60.0,63.33,Average
+STU0891,Male,2.0,75.3,High School,No,Completed,66,58,52.0,58.67,Average
+STU0892,Female,2.5,75.5,Master's,Yes,Completed,72,57,74.0,67.67,Average
+STU0893,Male,2.3,90.9,High School,Yes,Not Completed,62,61,52.0,58.33,Average
+STU0894,Female,2.9,75.0,High School,Yes,Not Completed,68,48,64.0,60.0,Average
+STU0895,Female,2.8,83.7,Bachelor's,Yes,Completed,74,56,55.0,61.67,Average
+STU0896,Male,3.2,92.0,Diploma,Yes,Not Completed,75,68,61.0,68.0,Average
+STU0897,Male,1.8,82.6,Diploma,Yes,Completed,41,61,60.0,54.0,Average
+STU0898,Female,3.3,81.6,Master's,Yes,Completed,79,74,68.0,73.67,Good
+STU0899,Female,2.2,54.7,Bachelor's,Yes,Not Completed,56,68,49.0,57.67,Average
+STU0900,Female,4.1,82.6,Bachelor's,Yes,Completed,69,56,72.0,65.67,Average
+STU0901,Male,1.9,95.8,Bachelor's,Yes,Not Completed,52,64,33.0,49.67,Average
+STU0902,Male,2.0,68.9,High School,Yes,Completed,55,57,58.0,56.67,Average
+STU0903,Male,2.5,75.0,Bachelor's,Yes,Completed,55,50,51.0,52.0,Average
+STU0904,Male,3.8,66.0,High School,Yes,Completed,67,65,62.0,64.67,Average
+STU0905,Male,3.8,84.9,Master's,Yes,Completed,68,79,83.0,76.67,Good
+STU0906,Female,1.6,87.9,High School,Yes,Completed,64,62,67.0,64.33,Average
+STU0907,Female,3.0,90.3,High School,Yes,Completed,70,67,53.0,63.33,Average
+STU0908,Female,3.0,100.0,High School,Yes,Completed,63,60,63.0,62.0,Average
+STU0909,Female,0.5,85.8,High School,Yes,Not Completed,47,45,44.0,45.33,Needs Improvement
+STU0910,Female,3.8,77.0,High School,Yes,Not Completed,55,61,66.0,60.67,Average
+STU0911,Female,1.9,82.2,Bachelor's,No,Not Completed,59,63,57.0,59.67,Average
+STU0912,Female,2.2,84.0,High School,Yes,Not Completed,39,69,62.0,56.67,Average
+STU0913,Male,4.9,81.9,Master's,No,Not Completed,67,68,75.0,70.0,Good
+STU0914,Female,3.4,90.1,Diploma,No,Not Completed,70,65,54.0,63.0,Average
+STU0915,Male,4.2,92.4,Bachelor's,No,Not Completed,55,69,50.0,58.0,Average
+STU0916,Female,2.4,76.5,Master's,Yes,Completed,48,73,62.0,61.0,Average
+STU0917,Female,5.4,90.4,Master's,Yes,Not Completed,69,78,66.0,71.0,Good
+STU0918,Male,4.4,70.7,Master's,Yes,Completed,80,65,75.0,73.33,Good
+STU0919,Female,0.8,84.7,Bachelor's,Yes,Completed,68,64,60.0,64.0,Average
+STU0920,Female,3.1,91.9,Bachelor's,Yes,Completed,48,76,64.0,62.67,Average
+STU0921,Male,0.7,99.4,Master's,Yes,Not Completed,42,52,66.0,53.33,Average
+STU0922,Female,4.1,100.0,Bachelor's,Yes,Completed,82,78,75.0,78.33,Good
+STU0923,Male,5.3,81.2,Master's,Yes,Completed,72,80,65.0,72.33,Good
+STU0924,Male,3.2,71.3,Master's,Yes,Not Completed,51,63,70.0,61.33,Average
+STU0925,Male,2.4,97.2,Master's,Yes,Not Completed,77,73,68.0,72.67,Good
+STU0926,Male,1.8,92.3,High School,Yes,Not Completed,57,63,50.0,56.67,Average
+STU0927,Male,3.7,54.9,High School,Yes,Not Completed,41,52,40.0,44.33,Needs Improvement
+STU0928,Male,3.2,87.8,Master's,Yes,Not Completed,87,52,68.0,69.0,Average
+STU0929,Male,0.3,90.0,Diploma,Yes,Completed,57,50,62.0,56.33,Average
+STU0930,Male,0.3,92.4,High School,Yes,Completed,47,65,52.0,54.67,Average
+STU0931,Female,2.2,88.8,Diploma,Yes,Completed,43,55,58.0,52.0,Average
+STU0932,Male,0.9,92.9,High School,Yes,Not Completed,48,62,45.0,51.67,Average
+STU0933,Female,4.8,82.3,High School,Yes,Not Completed,58,70,61.0,63.0,Average
+STU0934,Male,4.2,65.3,Bachelor's,Yes,Not Completed,73,65,73.0,70.33,Good
+STU0935,Male,2.0,94.0,Diploma,No,Completed,61,66,51.0,59.33,Average
+STU0936,Male,3.4,77.5,Master's,Yes,Completed,58,58,70.0,62.0,Average
+STU0937,Female,2.2,76.7,High School,No,Completed,53,61,52.0,55.33,Average
+STU0938,Male,2.9,81.1,High School,Yes,Not Completed,52,56,58.0,55.33,Average
+STU0939,Female,1.2,67.4,High School,Yes,Completed,59,43,42.0,48.0,Needs Improvement
+STU0940,Male,3.5,75.5,Bachelor's,Yes,Completed,69,63,71.0,67.67,Average
+STU0941,Male,3.6,65.3,Master's,No,Not Completed,48,52,70.0,56.67,Average
+STU0942,Male,3.2,74.0,Bachelor's,Yes,Completed,55,67,62.0,61.33,Average
+STU0943,Female,3.2,75.9,Diploma,Yes,Completed,61,63,68.0,64.0,Average
+STU0944,Male,1.9,70.5,Bachelor's,Yes,Completed,83,71,53.0,69.0,Average
+STU0945,Male,4.1,73.5,High School,Yes,Completed,66,61,63.0,63.33,Average
+STU0946,Male,1.0,76.2,Master's,Yes,Completed,53,33,57.0,47.67,Needs Improvement
+STU0947,Male,1.4,68.0,Master's,Yes,Not Completed,45,57,50.0,50.67,Average
+STU0948,Female,4.1,90.5,Bachelor's,Yes,Not Completed,68,65,55.0,62.67,Average
+STU0949,Male,3.3,77.6,High School,Yes,Not Completed,69,68,63.0,66.67,Average
+STU0950,Male,2.6,84.9,Master's,Yes,Not Completed,55,70,71.0,65.33,Average
+STU0951,Female,3.3,89.7,Bachelor's,Yes,Not Completed,72,61,69.0,67.33,Average
+STU0952,Male,3.6,77.6,Master's,Yes,Not Completed,70,79,74.0,74.33,Good
+STU0953,Female,3.3,90.8,High School,Yes,Not Completed,48,60,62.0,56.67,Average
+STU0954,Female,2.8,93.2,Bachelor's,Yes,Completed,49,70,67.0,62.0,Average
+STU0955,Male,3.2,85.4,Master's,Yes,Not Completed,34,68,58.0,53.33,Average
+STU0956,Male,3.8,86.5,Diploma,Yes,Not Completed,61,66,60.0,62.33,Average
+STU0957,Female,3.1,100.0,High School,Yes,Completed,62,63,73.0,66.0,Average
+STU0958,Male,3.8,78.3,Master's,Yes,Not Completed,67,82,71.0,73.33,Good
+STU0959,Female,0.3,86.5,High School,Yes,Not Completed,37,43,22.0,34.0,Needs Improvement
+STU0960,Male,2.0,78.7,High School,No,Completed,45,57,50.0,50.67,Average
+STU0961,Female,3.1,73.8,Diploma,No,Completed,75,61,56.0,64.0,Average
+STU0962,Male,2.8,72.1,Diploma,No,Completed,55,64,51.0,56.67,Average
+STU0963,Male,4.1,91.8,Bachelor's,Yes,Completed,69,81,78.0,76.0,Good
+STU0964,Male,5.5,81.9,Diploma,Yes,Not Completed,69,68,62.0,66.33,Average
+STU0965,Female,2.4,97.9,Bachelor's,Yes,Not Completed,56,60,76.0,64.0,Average
+STU0966,Female,2.4,66.0,Bachelor's,Yes,Completed,62,67,51.0,60.0,Average
+STU0967,Male,2.4,87.1,High School,Yes,Not Completed,65,60,46.0,57.0,Average
+STU0968,Female,1.5,77.3,Bachelor's,Yes,Not Completed,55,40,54.0,49.67,Average
+STU0969,Female,3.4,80.9,High School,Yes,Not Completed,56,54,54.0,54.67,Average
+STU0970,Male,0.7,88.9,Diploma,Yes,Not Completed,37,51,57.0,48.33,Needs Improvement
+STU0971,Male,2.0,69.6,High School,Yes,Not Completed,53,55,55.0,54.33,Average
+STU0972,Male,1.2,76.0,Bachelor's,Yes,Completed,51,57,62.0,56.67,Average
+STU0973,Male,1.4,83.3,High School,Yes,Not Completed,46,50,54.0,50.0,Average
+STU0974,Male,3.5,83.2,Bachelor's,Yes,Not Completed,62,64,56.0,60.67,Average
+STU0975,Female,4.8,74.8,Bachelor's,No,Not Completed,67,57,73.0,65.67,Average
+STU0976,Male,1.7,69.6,Diploma,Yes,Completed,62,62,51.0,58.33,Average
+STU0977,Male,2.4,80.9,High School,Yes,Completed,51,70,52.0,57.67,Average
+STU0978,Female,4.5,90.8,Bachelor's,Yes,Completed,75,85,96.0,85.33,Excellent
+STU0979,Male,3.0,71.7,Bachelor's,Yes,Not Completed,53,54,61.0,56.0,Average
+STU0980,Female,3.5,100.0,Bachelor's,Yes,Not Completed,62,70,59.0,63.67,Average
+STU0981,Female,2.2,92.0,Bachelor's,Yes,Completed,54,73,54.0,60.33,Average
+STU0982,Male,4.2,88.3,Master's,Yes,Not Completed,73,54,76.0,67.67,Average
+STU0983,Female,1.5,81.6,Bachelor's,Yes,Completed,45,68,58.0,57.0,Average
+STU0984,Male,3.1,76.8,Master's,Yes,Not Completed,44,52,70.0,55.33,Average
+STU0985,Male,4.6,81.0,Bachelor's,Yes,Completed,76,74,66.0,72.0,Good
+STU0986,Female,2.7,91.2,Bachelor's,Yes,Completed,68,66,56.0,63.33,Average
+STU0987,Male,4.3,88.4,High School,Yes,Not Completed,54,59,71.0,61.33,Average
+STU0988,Male,2.9,93.2,Bachelor's,Yes,Completed,57,66,66.0,63.0,Average
+STU0989,Male,0.7,75.2,Master's,Yes,Not Completed,55,50,40.0,48.33,Needs Improvement
+STU0990,Male,0.7,95.4,Bachelor's,Yes,Not Completed,33,64,59.0,52.0,Average
+STU0991,Male,2.8,95.0,Diploma,Yes,Completed,62,59,74.0,65.0,Average
+STU0992,Female,3.1,92.8,Bachelor's,Yes,Not Completed,61,65,65.0,63.67,Average
+STU0993,Male,4.0,84.7,High School,Yes,Not Completed,61,60,45.0,55.33,Average
+STU0994,Female,3.7,84.4,Diploma,Yes,Completed,58,73,69.0,66.67,Average
+STU0995,Male,4.0,76.6,Bachelor's,Yes,Completed,72,73,67.0,70.67,Good
+STU0996,Male,2.4,94.3,Master's,Yes,Completed,68,78,50.0,65.33,Average
+STU0997,Female,2.2,91.6,Bachelor's,Yes,Completed,61,52,81.0,64.67,Average
+STU0998,Male,3.1,81.2,High School,Yes,Not Completed,76,57,50.0,61.0,Average
+STU0999,Male,2.8,84.2,Diploma,No,Completed,43,63,76.0,60.67,Average
+STU1000,Male,2.5,99.3,High School,Yes,Not Completed,74,74,68.0,72.0,Good
